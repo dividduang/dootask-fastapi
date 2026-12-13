@@ -56,6 +56,33 @@ py -3.12 -m venv .venv
 
 示例密码仅说明格式，部署时换为唯一随机密码；原注册邮箱长度最多32字符、密码UTF-8最多32字节的约束保留。当前隔离库已通过真实并发HTTP注册产生唯一首管理员，私密凭据仅留本机 `.runtime/qa-accounts.json`，不写入报告或Git；再次注册不会变成管理员。一次错误登录可触发验证码，自动化不能把随后的无验证码拒绝误报成改密失效。
 
+### 目录接入配置（.env 引导）
+
+部署目录（AD/LDAP）配置沿用历史 PHP 变量名写在仓库根 `.env`（该文件被 `.gitignore` 忽略，不入库）：
+
+```
+LDAP_SERVER = 'dc.example.test'
+LDAP_Bind_DN = 'CN=svc,OU=AD,DC=example,DC=com'
+LDAP_Bind_DN_PASSWORD = '<服务账号口令>'
+LDAP_Base_DN = ["OU=Staff,DC=example,DC=com","OU=Contractors,DC=example,DC=com"]
+```
+
+后端启动时（`backend/ldap_env.py`，lifespan 内）把该文件翻译成 `settings` 表 `thirdAccessSetting` 分组写入，不再需要进「第三方接入」页面手填：
+
+| .env 变量 | settings 字段 | 说明 |
+| --- | --- | --- |
+| `LDAP_SERVER` | `ldap_host` | `ldaps://` 前缀保留（走 TLS/636），`ldap://` 前缀去掉 |
+| `LDAP_PORT`（可选） | `ldap_port` | 缺省 389；`ldaps://` 缺省 636 |
+| `LDAP_Bind_DN` | `ldap_user_dn` | 服务账号 Bind DN |
+| `LDAP_Bind_DN_PASSWORD` | `ldap_password` | 服务账号口令 |
+| `LDAP_Base_DN` | `ldap_base_dn` | 单个 DN 原样使用；多个 DN 归一为公共域根（如 `DC=example,DC=com`），因为列出的容器并不覆盖目录里的全部用户 |
+| `LDAP_Login_Attr`（可选） | `ldap_login_attr` | 登录检索属性，默认 `mail`；仅接受 `cn`/`uid`/`mail`/`sAMAccountName`/`userPrincipalName` |
+| — | `ldap_open` | 文件给出完整凭据时置 `open`，否则不写 |
+
+规则：只覆盖文件里给出的字段，`ldap_sync_local` 等后台已保存的值保持不变；值相同则不写库（重启幂等）；文件缺失、凭据不全或 `DOOTASK_LDAP_FROM_ENV=off` 时完全不动数据库，因此可以在页面里手工维护配置。改文件路径用 `DOOTASK_ENV_FILE=<path>`。**该文件是服务账号明文口令来源，必须按部署凭据管理，不能入库。**
+
+登录页会记住上次登录的账号（`cacheLoginEmail`）。在该输入框继续输入会**替换**预置账号而不是追加，避免拼出无效邮箱；口令由浏览器密码管理器自动填充时提交也会取用可见值。
+
 ### 验收命令
 
 在 PowerShell 先加载运行环境（不会启动服务）：
@@ -70,7 +97,7 @@ foreach ($file in @('.runtime/runtime.env','.runtime/backend.env')) {
 }
 $env:DOOTASK_TEST_EMAIL='<synthetic account email>'
 $env:DOOTASK_TEST_PASSWORD='<synthetic account current password>'
-.\.venv\Scripts\python.exe -m unittest backend.tests_shared backend.templates.tests_host
+.\.venv\Scripts\python.exe -m unittest backend.tests_shared backend.templates.tests_host backend.tests_ldap_env
 .\.venv\Scripts\python.exe -m tests.test_accounts_contract
 .\.venv\Scripts\python.exe -m backend.tests_files
 .\.venv\Scripts\python.exe -m backend.tests_projects
@@ -86,7 +113,7 @@ $env:DOOTASK_PROJECT_TEST_TOKENS='["<admin token>","<member token>","<outsider t
 
 **fresh顺序约束：** `backend.tests_independent`必须在init-db后、任何注册前执行，并设置 `DOOTASK_TEST_INDEPENDENT=1`；设置 `DOOTASK_TEST_BASE_URL=http://127.0.0.1:18080`可通过真实HTTP并发注册，`DOOTASK_TEST_ACCOUNTS_FILE`只能指向私密忽略目录。它会保留两个新账号并重置普通成员测试密码，当前版本把随机合成凭据仅存指定私密文件；不能在当前非空库重跑或清空未知库来迁就它。之后再运行上面的共享/域/真实DB检查。可重放入口为 `python -m tests.backend_core_acceptance [--readback]`、`python -m tests.backend_persistence_snapshot <label>`（当前合成fixture IDs）、`python -m tests.backend_inventory_acceptance`、`python -m tests.ws_crash_acceptance`；均使用本机私密合成账号状态与隔离库，crash场景只创建并终止专用18081进程。
 
-仍未验证/缺真实服务：SMTP与邮件验证、LDAP、Manticore/embedding历史权限索引、AI/SSE成功流、外部appstore安装器/hooks、Office/nginx/预览、LibreOffice、Agora/推送/人脸等。Manticore无本地镜像/程序，官方Docker Hub实际拉取超时；不是缺用户密码。`/appstore/api/v1/internal/installed`现由独立后端认证后读取真实本地安装registry与package菜单，空新环境诚实返回零安装，浏览器不再因该入口404报错；不伪造外部商店、安装或hook成功。APP_KEY未配置的onboard/offboard outbox仍保留失败并退避，不是商业授权门禁。核心push/message/ZIP通知均已真实消费，观察窗口没有未注册kind重试。完整边界见1219及前端/协议验收报告。
+仍未验证/缺真实服务：SMTP与邮件验证、Manticore/embedding历史权限索引、AI/SSE成功流、外部appstore安装器/hooks、Office/nginx/预览、LibreOffice、Agora/推送/人脸等。LDAP 登录已对真实 AD 实测通过：服务账号 bind、用户检索命中、错误口令被拒、正确口令登录并建 `identity=ldap` 账号、浏览器登录页进入仪表盘；反向同步（`ldap_sync_local`）、AD 组/部门映射、改密回写 AD 与 LDAPS 证书路径仍未验证。Manticore无本地镜像/程序，官方Docker Hub实际拉取超时；不是缺用户密码。`/appstore/api/v1/internal/installed`现由独立后端认证后读取真实本地安装registry与package菜单，空新环境诚实返回零安装，浏览器不再因该入口404报错；不伪造外部商店、安装或hook成功。APP_KEY未配置的onboard/offboard outbox仍保留失败并退避，不是商业授权门禁。核心push/message/ZIP通知均已真实消费，观察窗口没有未注册kind重试。完整边界见1219及前端/协议验收报告。
 
 ## 安全与可靠性边界
 

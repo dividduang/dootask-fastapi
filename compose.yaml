@@ -51,10 +51,12 @@ services:
       CSRF_SECRET: ${CSRF_SECRET:?Run python3 deploy/configure.py}
       PGP_STORAGE_KEY: ${PGP_STORAGE_KEY:?Run python3 deploy/configure.py}
       CORRESPONDING_SOURCE_URL: ${CORRESPONDING_SOURCE_URL:-}
+      DOOTASK_ENV_FILE: /app/ldap.env
     ports:
       - "127.0.0.1:${APP_PORT:-18080}:18080"
     volumes:
       - app-data:/data
+      - ./.runtime/docker/ldap.env:/app/ldap.env:ro
     depends_on:
       mariadb:
         condition: service_healthy
@@ -70,6 +72,41 @@ services:
       - no-new-privileges:true
     cap_drop:
       - ALL
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+  nginx:
+    image: ${NGINX_IMAGE:-nginx:alpine}
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    ports:
+      - "${PUBLIC_BIND_IP:-127.0.0.1}:${HTTP_PORT:-25565}:80"
+      - "${PUBLIC_BIND_IP:-127.0.0.1}:${HTTPS_PORT:-32768}:443"
+    volumes:
+      - ./deploy/nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./deploy/nginx/certs:/etc/nginx/certs:ro
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    cap_add:
+      # The nginx master starts as root, fixes the ownership of its cache
+      # directories and drops to the unprivileged worker user.
+      - CHOWN
+      - SETUID
+      - SETGID
+      - NET_BIND_SERVICE
+      - DAC_OVERRIDE
     logging:
       driver: json-file
       options:

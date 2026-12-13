@@ -41,6 +41,44 @@ To check login, object permissions, uploaded bytes, frontend assets and authenti
 docker compose exec -T app python -m deploy.smoke
 ```
 
+## Reverse proxy
+
+`deploy/nginx/nginx.conf` turns the `nginx` service into the only public entry point: it terminates
+HTTP and HTTPS and proxies to `app:18080` inside the compose network. The application container
+keeps its loopback-only publish (`127.0.0.1:18080`), so the proxy is the intended access path.
+
+Generate a self-signed certificate on the server (the material stays local, `deploy/nginx/certs/`
+is git-ignored) and point the published ports at a private address:
+
+```sh
+mkdir -p deploy/nginx/certs && chmod 700 deploy/nginx/certs
+openssl req -x509 -nodes -newkey rsa:2048 -days 365 \
+  -keyout deploy/nginx/certs/server.key -out deploy/nginx/certs/server.crt \
+  -subj "/CN=dootask-fastapi.internal" \
+  -addext "subjectAltName=DNS:localhost,IP:<server-ip>"
+chmod 600 deploy/nginx/certs/server.key
+```
+
+Add to `.env`:
+
+```sh
+PUBLIC_BIND_IP=<server-ip>   # bind the proxy to one private address
+HTTP_PORT=25565
+HTTPS_PORT=32768
+NGINX_IMAGE=nginx:alpine
+```
+
+Then start it:
+
+```sh
+docker compose up -d --wait nginx
+```
+
+`PUBLIC_BIND_IP` must stay a private address: the application is not accepted for untrusted
+multi-user networks or public deployment (see the root README security gate), so the proxy carries
+no authentication of its own and only restricts reachability. Put an authenticating layer in front of
+it before widening the audience.
+
 ## Operations
 
 ```sh

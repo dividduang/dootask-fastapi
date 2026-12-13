@@ -28,6 +28,7 @@ class Settings:
     appstore_url: str = "http://appstore"
     app_key: str = ""
     ai_url: str = "http://nginx/ai"
+    env_file: Path = ROOT / ".env"
 
     @classmethod
     def from_env(cls):
@@ -62,4 +63,5 @@ class Settings:
             appstore_url=os.environ.get("APPSTORE_URL", "http://appstore"),
             app_key=os.environ.get("APP_KEY", ""),
             ai_url=os.environ.get("AI_URL", "http://nginx/ai"),
+            env_file=Path(os.environ.get("DOOTASK_ENV_FILE", ROOT / ".env")).resolve(),
         )

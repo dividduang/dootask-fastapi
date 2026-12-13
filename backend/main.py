@@ -9,7 +9,7 @@ from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse, Response
 from starlette.concurrency import run_in_threadpool
 from sqlalchemy.exc import IntegrityError, SQLAlchemyError
-from . import auth, crypto, db, security
+from . import auth, crypto, db, ldap_env, security
 from .config import Settings
 from .context import RequestContext, current_context
 from .errors import ApiError, failure, success, json_default, load_translations
@@ -248,6 +248,7 @@ def create_app(settings=None):
     @asynccontextmanager
     async def lifespan(app):
         engine = await run_in_threadpool(db.configure, settings)
+        await run_in_threadpool(ldap_env.sync, settings)
         try:
             for registrar in (accounts.register_jobs, projects.register_jobs, dialog.register_jobs,
                               assistant.register_jobs, files.register_jobs, reports.register_jobs, search.register_jobs):

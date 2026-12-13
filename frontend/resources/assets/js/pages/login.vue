@@ -193,6 +193,7 @@ export default {
             loginJump: false,
 
             email: '',
+            restoredEmail: '',
             password: '',
             password2: '',
             code: '',
@@ -207,7 +208,8 @@ export default {
 
     async mounted() {
         this.privacyShow = !!this.$isEEUIApp && (await $A.IDBString("cachePrivacyShow")) !== "no";
-        this.email = await $A.IDBString("cacheLoginEmail") || ''
+        this.restoredEmail = await $A.IDBString("cacheLoginEmail") || ''
+        this.email = this.restoredEmail
         //
         if (this.$isSoftware) {
             this.chackServerUrl().catch(_ => {});
@@ -299,6 +301,9 @@ export default {
         },
         loginMode() {
             this.qrcodeRefresh()
+        },
+        email(value) {
+            this.onEmailInput(value)
         },
     },
 
@@ -520,8 +525,23 @@ export default {
             }
         },
 
+        onEmailInput(value) {
+            // Typing over the remembered account replaces it. An email input
+            // cannot preselect its text, so the restored prefix is dropped
+            // here instead of silently producing an invalid login address.
+            if (this.restoredEmail && value !== this.restoredEmail && value.indexOf(this.restoredEmail) === 0) {
+                this.email = value.slice(this.restoredEmail.length)
+                this.restoredEmail = ''
+            }
+        },
+
         onLogin() {
             this.chackServerUrl(true).then(() => {
+                // Browser password managers fill the field without a Vue input
+                // event, so the model stays empty; adopt the visible value.
+                if (!this.password && this.$refs.password && this.$refs.password.$refs && this.$refs.password.$refs.input) {
+                    this.password = this.$refs.password.$refs.input.value || ''
+                }
                 this.email = $A.trim(this.email)
                 this.password = $A.trim(this.password)
                 this.password2 = $A.trim(this.password2)
