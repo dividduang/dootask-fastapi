@@ -22,7 +22,7 @@ if TYPE_CHECKING:
 
 _CSRF_COOKIE = "dootask_csrf"
 _CSRF_NONCE = re.compile(r"[0-9a-f]{64}\Z")
-_STATIC_ROOTS = frozenset({"assets", "audio", "css", "docs", "images", "js", "language", "tools"})
+_STATIC_ROOTS = frozenset({"assets", "audio", "css", "images", "js", "language", "tools"})
 _STATIC_FILES = frozenset({"favicon.ico", "privacy.html", "robots.txt"})
 _PRIVATE_SUFFIXES = frozenset({
     ".php", ".php3", ".php4", ".php5", ".php7", ".php8", ".phtml", ".phar",
@@ -179,8 +179,6 @@ def install_host(app: FastAPI, settings: Settings) -> None:
             return RedirectResponse(str(request.base_url) + "api/system/version", status_code=301)
         if clean == "health":
             return PlainTextResponse("ok")
-        if clean == "api":
-            return RedirectResponse(str(request.base_url) + "docs/index.html", status_code=301)
         if clean == "default":
             return HTMLResponse("")
         if _VUE_ROUTES.fullmatch("/" + clean):

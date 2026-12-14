@@ -1020,18 +1020,6 @@
         "ru": "Ошибка упаковки, пожалуйста, повторите попытку позже..."
     },
     {
-        "key": "请开启您PHP环境的openssl",
-        "zh": "",
-        "zh-CHT": "請開啟您PHP環境的openssl",
-        "en": "Please enable openssl in your PHP environment",
-        "ko": "PHP 환경에서 openssl을 활성화하세요",
-        "ja": "PHPの環境でopensslを有効にしてください",
-        "de": "Bitte aktivieren Sie openssl in Ihrer PHP-Umgebung",
-        "fr": "Veuillez activer openssl dans votre environnement PHP",
-        "id": "Harap aktifkan openssl di lingkungan PHP Anda",
-        "ru": "Пожалуйста, включите openssl в вашей среде PHP"
-    },
-    {
         "key": "对话不存在或已被删除",
         "zh": "",
         "zh-CHT": "對話不存在或已被刪除",

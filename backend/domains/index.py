@@ -24,10 +24,6 @@ from .files_support import actor, row, safe_name, encoded, decoded, store_stream
 from . import files
 
 
-def api(connection, context, data, settings):
-    return RedirectResponse(context.base_url.rstrip('/') + '/docs/index.html', status_code=301)
-
-
 def to_preview_url(context, data):
     name = data['name']
     ext = data.get('ext', '')
@@ -189,7 +185,7 @@ def crontab(connection, context, data, settings):
     return Response('success', media_type='text/plain')
 
 
-ROUTES = {'api': api, 'crontab': crontab, 'desktop/publish': desktop__publish,
+ROUTES = {'crontab': crontab, 'desktop/publish': desktop__publish,
           'drawio/iconsearch': drawio__iconsearch, 'online/preview': online__preview}
 # main/version/health/avatar are owned and installed by the shared host/ avatar module.
 

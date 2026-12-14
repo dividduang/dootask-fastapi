@@ -62,9 +62,5 @@ Thumbs.db
 
 *.jks
 *.keystore
-# Shipped Swagger vendor resources are frontend artifacts, not backend dependencies.
-!/frontend/public/docs/vendor/
-!/frontend/public/docs/vendor/**
-
 # Reverse-proxy TLS material is generated per host and must never be committed.
 /deploy/nginx/certs/
