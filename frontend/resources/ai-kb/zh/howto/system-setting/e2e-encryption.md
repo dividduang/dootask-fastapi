@@ -40,7 +40,6 @@ last_verified: v1.8.89
 - `users/operation` / `users/delete/account` — 账号敏感操作
 - `users/bot/*` — 机器人接口
 - `dialog/msg/*` — 所有消息收发（包括私聊、群聊、文件消息等）
-- `system/license` — 授权信息
 
 WebSocket 通道则会在握手后用 PGP 公钥协商一次会话密钥再传输。
 未在白名单内的 HTTP 接口（任务、项目、文件元数据等）仍走明文 + HTTPS。

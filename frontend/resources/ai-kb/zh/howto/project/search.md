@@ -17,7 +17,7 @@ prerequisites: []
 negative:
   - 默认不显示已归档项目，要切到「已归档」筛选
   - 普通成员搜不到自己未加入的项目（即便项目名公开）
-  - 不支持按项目内任务名 / 描述全文搜（要走 [[search 全局搜索]]）
+  - 不支持按项目内任务名 / 描述全文搜（要用全局搜索，见 [[menu-navigation.search.menu-map]]）
 last_verified: v1.7.90
 ---
 

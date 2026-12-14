@@ -44,7 +44,7 @@ class HostContract(unittest.TestCase):
         for path in (
             "/", "/pro", "/login", "/token", "/preload", "/manage", "/meeting", "/meeting/12/key",
             "/manage/dashboard", "/manage/calendar", "/manage/messenger/open",
-            "/manage/setting", "/manage/setting/system-update", "/manage/setting/license",
+            "/manage/setting",
             "/manage/project/invite", "/manage/project/invite/key", "/manage/project/12",
             "/manage/file", "/manage/file/12/34", "/manage/application",
             "/single/file/msg/12", "/single/file/task/12", "/single/file/12",

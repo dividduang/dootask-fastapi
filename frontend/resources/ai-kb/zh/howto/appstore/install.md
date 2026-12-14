@@ -38,14 +38,14 @@ last_verified: v1.7.90
 5. 安装完成后到「应用」页刷新，对应入口出现
 
 ## 安装做了什么
-- 在 `docker/appstore/config/{appId}/` 写入 `config.yml`，包含 `status: installed`、`install_at`、`install_version`、`params`
+- 在应用目录 `APPSTORE_ROOT/config/{appId}/`（容器内默认 `/data/appstore`）写入 `config.yml`，包含 `status: installed`、`install_at`、`install_version`、`params`
 - 把对应 `docker-compose.yml` 起动；新容器与 DooTask 共享网络
 - 部分插件会通过 menu_items 注册微应用入口到普通成员的「应用」页
 
 ## 安装成功验证
 - 应用商店里该插件标记为「已安装」
 - 普通成员的「应用」菜单看到对应入口
-- 后端 `App\Module\Apps::isInstalled('xxx')` 返回 true
+- 后端读取 `APPSTORE_ROOT/config/{appId}/config.yml` 能拿到 `status: installed`
 
 ## 常见可装插件
 ai、approve、checkin、face、office、drawio、minder、okr、search、fileview、community_kuaifan_memos、community_kuaifan_kpi 等。

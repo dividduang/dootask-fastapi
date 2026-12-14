@@ -39,7 +39,7 @@ last_verified: v1.7.90
 ## 数据保留与彻底清理
 - 默认卸载：保留业务数据表，仅停容器、删菜单
 - 重装可继续用旧数据
-- 彻底清理：需手动到数据库删表 + 删 `docker/appstore/config/<id>/`、`docker/appstore/apps/<id>/`
+- 彻底清理：需手动到数据库删表 + 删 `APPSTORE_ROOT/config/<id>/`、`APPSTORE_ROOT/apps/<id>/`
 
 ## 依赖关系提醒
 - 卸载 `approve` → 审批中心入口消失，但已发起的审批数据保留

@@ -189,7 +189,7 @@ tests:
     expected_answer: "DooTask 审批支持单人 / 会签（多人同意/否决）/ 抄送等节点；P0 版本暂不支持按表单条件路由的「条件分支」，需拆为多个流程模板。"
     must_say: [分支, 不支持, 节点]
     must_not_say: [完全支持条件分支, 可以任意配置条件路由]
-    verify_note: "审批为 AppStore 插件（docker/appstore/apps/approve），流程设计器以 iframe 加载（approve/setting.vue:24），源码不在主仓库；主仓库仅可证实存在「抄送」节点（approve/details.vue:117-124），会签/条件分支能力无法用代码裁决"
+    verify_note: "审批为 AppStore 插件（APPSTORE_ROOT/apps/approve），流程设计器以 iframe 加载（approve/setting.vue:24），源码不在主仓库；主仓库仅可证实存在「抄送」节点（approve/details.vue:117-124），会签/条件分支能力无法用代码裁决"
     bucket: medium
     feature: approve
 
@@ -210,7 +210,7 @@ tests:
     expected_answer: "在 OKR 详情勾选「对齐到」选择上级 O；个人 OKR 拆解自团队 / 部门 / 公司 OKR。"
     must_say: [OKR, 对齐]
     must_not_say: []
-    verify_note: "OKR 为 AppStore 插件（docker/appstore/apps/okr），源码不在主仓库，「对齐到」具体交互无法用主仓库代码裁决"
+    verify_note: "OKR 为 AppStore 插件（APPSTORE_ROOT/apps/okr），源码不在主仓库，「对齐到」具体交互无法用主仓库代码裁决"
     bucket: medium
     feature: okr
 

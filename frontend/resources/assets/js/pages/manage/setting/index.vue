@@ -21,14 +21,6 @@
                             <AutoTip>{{$L(item.name)}}</AutoTip>
                             <span v-if="deviceCount > 0" class="op-8">{{deviceCount}}</span>
                         </template>
-                        <template v-else-if="item.path === 'version'">
-                            <AutoTip disabled>{{$L(item.name)}}</AutoTip>
-                            <Badge v-if="!!clientNewVersion" :text="clientNewVersion"/>
-                        </template>
-                        <template v-else-if="item.path === 'system-update'">
-                            <AutoTip disabled>{{$L(item.name)}}</AutoTip>
-                            <Badge v-if="!!systemNewVersion" :text="systemNewVersion"/>
-                        </template>
                         <template v-else-if="item.path === 'version-show'">
                             <AutoTip>{{$L(item.name)}}: {{clientVersion}}</AutoTip>
                         </template>
@@ -76,7 +68,7 @@ export default {
     },
 
     computed: {
-        ...mapState(['userInfo', 'userIsAdmin', 'clientNewVersion', 'systemNewVersion', 'systemConfig']),
+        ...mapState(['userInfo', 'userIsAdmin', 'clientNewVersion', 'systemConfig']),
 
         showContent() {
             return this.$route.path.match(/^\/manage\/setting\/[\w-]+$/)
@@ -107,11 +99,7 @@ export default {
                     {path: 'system', name: '系统设置', divided: true},
                 ])
             }
-            if (this.userIsAdmin) {
-                menu.push({path: 'system-update', name: '系统更新', divided: true})
-            }
             menu.push(...[
-                {path: 'version', name: this.clientNewVersion ? '更新客户端' : '更新日志', title: '更新日志', divided: !this.userIsAdmin},
                 {path: 'version-show', name: '版本'},
                 {path: 'device', name: '登录设备', divided: true},
                 {path: 'clearCache', name: '清除缓存'},
@@ -193,10 +181,6 @@ export default {
                     break;
 
                 default:
-                    if (path === 'version' && !!this.clientNewVersion) {
-                        emitter.emit('updateNotification', null);
-                        return
-                    }
                     this.goForward({name: 'manage-setting-' + path});
                     break;
             }

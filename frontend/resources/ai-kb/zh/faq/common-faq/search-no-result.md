@@ -16,10 +16,10 @@ related_tools: []
 related_pages: []
 prerequisites: []
 negative:
-  - DooTask 默认不带全文搜索引擎，需在应用市场装 search 插件（Manticore）
-  - 没装搜索插件时降级为 MySQL LIKE，只能搜简单关键字且速度慢
-  - Manticore 装上后历史数据需要回填一次才能搜到
-last_verified: v1.7.90
+  - 全局搜索默认不带全文搜索引擎，需单独部署 Manticore 服务
+  - 没启用 Manticore 时退化为数据库模糊匹配，只能搜简单关键字且速度慢
+  - 没有手动重建索引的界面入口，索引由后台任务维护
+last_verified: v1.9.66
 ---
 
 # 全局搜索没结果 / 搜索功能不可用
@@ -30,36 +30,26 @@ last_verified: v1.7.90
 - 同义词模糊搜索完全无效
 
 ## 原因
-全局搜索依赖 Manticore Search 引擎，由 search 插件提供：
+全局搜索的索引由 Manticore Search 提供：
 
 | 状态 | 表现 |
 |---|---|
-| 未装 search 插件 | 降级到 MySQL `LIKE`，慢且弱 |
-| 已装但未回填 | 新数据能搜，老数据搜不到 |
-| 装了但容器没起 | 全局搜索完全失败 |
+| 未启用 Manticore | 退化为数据库模糊匹配，只按名称 / 描述等字段包含关键字，慢且弱 |
+| 启用但服务不可达 | 搜索报错（如「Manticore搜索服务未配置」或 Manticore 返回的错误） |
+| 索引未建好 | 新数据能搜，老数据搜不到 |
 
-`app/Module/Manticore/` 判断可用性，不可用就降级。
+后端按「是否装了 `manticore` 应用或是否配置了 `MANTICORE_URL`」判断是否启用。
 
 ## 解决
 
-**装搜索插件（管理员）**
-进 AppStore（[[appstore.entry.menu-map]]）找「search」插件（Manticore 15.x）→ 安装 → 等容器启动。
+**启用搜索（管理员）**
+由运维部署 Manticore 服务，并在部署环境里配置 `MANTICORE_URL`。
 
-**回填历史数据**
-插件首启自动同步增量，老数据要管理员触发：
-- 「应用 → 系统设置 → 搜索」找「重建索引」
-- 或 `./cmd artisan manticore:rebuild`（视版本）
-
-**检查容器**
-```bash
-docker ps | grep manticore
-```
-没起就 `./cmd up`。
+**索引**
+索引表由后台任务创建与重建（按 100 条一批回填），没有手动重建的界面入口。
 
 **看后端日志**
-搜索失败日志会写 `Manticore search error: <错误>`，查 `storage/logs/laravel.log` 过滤 `Manticore`。
-
-**关键字过短**：默认最小 2-3 字符。
+`docker compose logs app`，过滤 `Manticore`。
 
 ## 不支持
 - 不支持自定义同义词词典

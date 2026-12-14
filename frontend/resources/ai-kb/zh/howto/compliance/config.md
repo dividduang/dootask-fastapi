@@ -49,11 +49,11 @@ DooTask 没有集中页面，按以下分散位置逐项检查：
    - 详见 [[data-export.concept]]
 
 6. 数据保留与销毁
-   - 写脚本定期清理 `web_socket_msgs`、`temp/` 临时文件
+   - 按业务删除历史消息；上传临时文件由定时任务清理
    - 离职员工走「团队管理 → 删除」自动触发 `user_offboard` hook
 
 7. 数据备份与本地化
-   - 用项目提供的 `./cmd backup` 类脚本（如有）定期备份数据库 + uploads
+   - 按部署文档自行定期备份数据库 + 应用数据卷，见 [[common-faq.deploy-backup.faq]]
    - 备份文件应加密存放、限制访问
 
 8. 传输加密

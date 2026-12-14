@@ -18,7 +18,7 @@ const vueTemplateCompiler = require("vue-template-compiler");
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const FRONTEND_DIR = join(ROOT, "resources", "assets", "js");
-const ORIGINAL_WEB_FILE = join(ROOT, "language", "original-web.txt");
+const WEB_SOURCE_FILE = join(ROOT, "language", "web-source.txt");
 const TRANSLATE_FILE = join(ROOT, "language", "translate.json");
 const PUBLIC_WEB_DIR = join(ROOT, "public", "language", "web");
 const LANGUAGE_FIELDS = ["key", "zh", "zh-CHT", "en", "ko", "ja", "de", "fr", "id", "ru"];
@@ -961,7 +961,7 @@ function validateGeneratedFiles(originalKeys, translationsByNormalizedKey, trans
     }
 
     if (options.skipIndexComparison) {
-        errors.push("public/language/web：上游 original-web.txt 或 translate.json 已存在缺失/重复，已跳过逐索引内容比较以避免级联噪声");
+        errors.push("public/language/web：上游 web-source.txt 或 translate.json 已存在缺失/重复，已跳过逐索引内容比较以避免级联噪声");
         return {
             errors,
             rawPublicKeys: publicKeys
@@ -990,7 +990,7 @@ function validateGeneratedFiles(originalKeys, translationsByNormalizedKey, trans
         if (!translationRows.some(item => item.key === key)) {
             errors.push(`public/language/web/key.js[${index}]：key「${key}」不在 translate.json`);
         } else if (!expectedKeySet.has(key)) {
-            errors.push(`public/language/web/key.js[${index}]：key「${key}」不属于前端 original-web.txt`);
+            errors.push(`public/language/web/key.js[${index}]：key「${key}」不属于前端 web-source.txt`);
         }
     }
     return {
@@ -1001,7 +1001,7 @@ function validateGeneratedFiles(originalKeys, translationsByNormalizedKey, trans
     };
 }
 
-const originalLineItems = readOriginalLines(ORIGINAL_WEB_FILE);
+const originalLineItems = readOriginalLines(WEB_SOURCE_FILE);
 const originalKeys = originalLineItems.map(item => item.text);
 const originalLocations = new Map();
 for (const item of originalLineItems) {
@@ -1015,8 +1015,8 @@ const originalKeySet = new Set(originalKeys);
 const originalContextErrors = originalLineItems.flatMap(item => {
     if (!CONTEXT_KEY_PREFIX_RE.test(item.text)) return [];
     const source = contextSourceKey(item.text);
-    if (!source) return [`language/original-web.txt:${item.line}：上下文翻译键格式错误「${item.text}」`];
-    return source.trim() === "" ? [`language/original-web.txt:${item.line}：上下文翻译键原文不能为空`] : [];
+    if (!source) return [`language/web-source.txt:${item.line}：上下文翻译键格式错误「${item.text}」`];
+    return source.trim() === "" ? [`language/web-source.txt:${item.line}：上下文翻译键原文不能为空`] : [];
 });
 
 let translationRows = [];
@@ -1091,7 +1091,7 @@ const namedOriginalKeys = originalLineItems.flatMap(item =>
     (item.text.match(NAMED_PARAMETER_RE) || []).map(named => ({
         text: item.text,
         named,
-        location: `language/original-web.txt:${item.line}`,
+        location: `language/web-source.txt:${item.line}`,
     })),
 );
 const namedParameters = uniqueNamedParameters([...frontend.namedParameters, ...namedOriginalKeys]);
@@ -1115,7 +1115,7 @@ const blockerCounts = {
     "代码字面量未登记": missingLiterals.length,
     "Vue 模板中文硬编码": frontend.templateTexts.length,
     "命名变量占位符": namedParameters.length,
-    "original-web.txt 重复键": originalDuplicates.length,
+    "web-source.txt 重复键": originalDuplicates.length,
     "上下文翻译键格式错误": originalContextErrors.length,
     "translate.json raw (*)/(**) key": rawTranslateKeys.length,
     "translate.json 结构错误": translationFormatErrors.length,
@@ -1145,7 +1145,7 @@ if (namedParameters.length) {
     for (const item of namedParameters) console.log(`  ${item.location} ${item.named} 「${item.text}」`);
 }
 if (originalDuplicates.length) {
-    console.log("\n-- original-web.txt 重复键 --");
+    console.log("\n-- web-source.txt 重复键 --");
     for (const item of originalDuplicates) console.log(`  行 ${item.lines.join(", ")} 「${item.key}」`);
 }
 if (originalContextErrors.length) {
@@ -1170,7 +1170,7 @@ if (normalizedDuplicates.length) {
 }
 if (missingFrontendTranslations.length) {
     console.log("\n-- 前端键缺少 translate.json 翻译 --");
-    for (const item of missingFrontendTranslations) console.log(`  language/original-web.txt:${item.line} 「${item.key}」`);
+    for (const item of missingFrontendTranslations) console.log(`  language/web-source.txt:${item.line} 「${item.key}」`);
 }
 if (generated.errors.length) {
     console.log("\n-- public/language/web 结构或内容错误 --");

@@ -29,7 +29,7 @@ SECRETS = []
 EVENTS = []
 RESULTS = []
 RUN = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
-OUT = ROOT / 'docs/evidence/qa-protocol'
+OUT = ROOT / '.runtime/qa-protocol'
 CURRENT = ''
 
 
@@ -153,11 +153,11 @@ def register(label):
 
 
 def routes():
-    ledger = json.loads((ROOT / 'docs/evidence/integration/endpoint-coverage.json').read_text(encoding='utf-8'))
+    ledger = json.loads((ROOT / 'tests/fixtures/endpoint-coverage.json').read_text(encoding='utf-8'))
     rows = ledger['handlers']
     live = [r for r in rows if r['status'] == 'INSTALLED_IMPLEMENTATION_NOT_VERIFIED']
     denied = [r for r in rows if r['status'] == 'REJECTED_EXPLICIT_ALLOWLIST']
-    check(len(live) == 326 and len(denied) == 222, 'Frozen route counts differ')
+    check(len(live) == 322 and len(denied) == 222, 'Frozen route counts differ')
     failures = []
     observed = []
     for row in live:
@@ -178,7 +178,7 @@ def routes():
         api(path, ok=False)
     status, _, _, _ = request('GET','/api/users/__class__')
     check(status == 404, 'Unknown non-JSON API must be 404')
-    event('dispatch_coverage', installed=326, rejected=222, observations=observed, caveat='Dispatch-only; not 326 business successes')
+    event('dispatch_coverage', installed=322, rejected=222, observations=observed, caveat='Dispatch-only; not 322 business successes')
     check(not failures, f'Dispatch failures: {failures}')
 
 

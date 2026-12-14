@@ -10,60 +10,51 @@ aliases:
   - 装 HTTPS
   - 证书过期
   - 证书续期
-  - acme.sh
   - 自签证书
   - https 配置失败
   - 浏览器不安全提示
 related_tools: []
 related_pages: []
 prerequisites:
-  - 域名已解析到部署机
-  - 80 / 443 端口对外开放
+  - 部署机可以执行 docker compose 命令
+  - 对外端口已在防火墙 / 安全组放行
 negative:
-  - bin/https 脚本只支持 acme.sh 申请 Let's Encrypt 免费证书
-  - 不支持上传自定义商业证书（要自己改 nginx 配置）
+  - 没有内置的证书申请 / 自动续期工具，证书要自己准备
+  - 自带的 nginx 配置只挂载一份证书，不支持一个实例跑多域名
   - 自签证书浏览器会报「不安全」，仅适合内网测试
-last_verified: v1.7.90
+last_verified: v1.9.66
 ---
 
 # HTTPS / SSL 证书怎么配
 
 ## 问题
-- 默认 http://，想升级 https://
-- 证书过期要续期
+- 想把访问从 http:// 升到 https://
+- 证书过期要换
 - 配完 https 浏览器还提示不安全
 
-## 自带 HTTPS 工具
-`bin/https` 用 acme.sh + Let's Encrypt 免费签：
+## 怎么配
+HTTPS 由 compose 里的 `nginx` 服务终止，证书放在 `deploy/nginx/certs/`（该目录不入库），挂载到容器内的 `/etc/nginx/certs/server.crt` 与 `server.key`：
 
-```bash
-sudo ./cmd https install <域名>
-```
-
-会自动：拉临时 nginx 走 acme.sh 验证 → 证书放 `docker/nginx/site/ssl/` → 生成 `ssl.conf` → 改 `.env` 的 `APP_URL` 为 https → 重启 nginx。
+1. 内网 / 测试用自签证书：`openssl req -x509 -nodes -newkey rsa:2048 -days 365 -keyout deploy/nginx/certs/server.key -out deploy/nginx/certs/server.crt -subj "/CN=<域名>" -addext "subjectAltName=DNS:<域名>,IP:<服务器IP>"`，私钥权限设为 600
+2. 有正式证书时，把 crt / key 改名成 `server.crt` / `server.key` 放进同一目录
+3. 在 `.env` 里把 `PUBLIC_BIND_IP` 指向要对外的地址，并确认 `HTTPS_PORT`
+4. `docker compose up -d --wait nginx`
 
 ## 续期
-acme.sh 自动续期，也可手动 `sudo ./cmd https renew <域名>`。证书 90 天有效。
+没有自动续期：证书到期前重新生成或替换 `deploy/nginx/certs/` 下的文件，再 `docker compose restart nginx`。
 
 ## 配置失败常见原因
-- **80 端口被占**：acme.sh 要 80 端口验证 → 停占用进程
-- **域名未解析**：先 `dig <域名>` 确认指向当前机器
-- **防火墙没开 443**：云服务器开安全组
-- **APP_URL 没改**：检查 `.env`
-
-## 上传商业证书
-脚本不支持直接导入，手动：
-1. 把 crt + key 放 `docker/nginx/site/ssl/<域名>.{crt,key}`
-2. 复制 `bin/https` 中 ssl.conf 模板到 `docker/nginx/site/ssl.conf`
-3. 改 `.env` 的 `APP_URL=https://<域名>`
-4. `./cmd restart nginx`
+- 证书 / 私钥文件名或路径不对（容器内是 `/etc/nginx/certs/`）
+- 防火墙 / 安全组没放行 HTTPS 端口
+- 证书 CN / SAN 与访问域名不一致
+- nginx 容器起不来：`docker compose logs nginx`
 
 ## 仍提示不安全
-- 证书 / 私钥配错（检查中间证书完整性）
-- `APP_URL` 与浏览器访问域名不一致
+- 证书链不完整（缺中间证书）
+- 域名与证书 SAN 不一致
 - 清浏览器缓存 / 无痕模式
 - WebSocket 没升级到 wss → [[common-faq.sync-websocket-disconnect.faq]]
 
 ## 不支持
 - 不支持一个实例跑多域名
-- 不支持泛域名证书自动签（要手 acme.sh 走 DNS-01）
+- 不支持泛域名证书自动签

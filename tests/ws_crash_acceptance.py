@@ -18,7 +18,7 @@ for name in ('runtime.env','backend.env'):
     for line in (ROOT/'.runtime'/name).read_text(encoding='utf-8-sig').splitlines():
         if '=' in line and not line.startswith('#'):
             key,value=line.split('=',1);os.environ[key]=value
-OUT=ROOT/'docs/evidence/qa-backend'
+OUT=ROOT/'.runtime/qa-backend'
 ARM=ROOT/'.runtime/ws-crash-arm'
 MARKER=ROOT/'.runtime/ws-crash-breakpoint.json'
 
@@ -52,6 +52,7 @@ try:
     dialog=p.api('dialog/open/user',sender['token'],{'userid':receiver['userid']})
     env=os.environ.copy();env['QA_CRASH_USERID']=str(receiver['userid'])
     command=[sys.executable,'-m','tests.ws_crash_acceptance','--server']
+    OUT.mkdir(parents=True, exist_ok=True)
     with (OUT/'ws-crash-process.log').open('wb') as logfile:
         process=subprocess.Popen(command,cwd=ROOT,env=env,stdout=logfile,stderr=subprocess.STDOUT)
     p.event('owned_process_started',pid=process.pid,command=command)

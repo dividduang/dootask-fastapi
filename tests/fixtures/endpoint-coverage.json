@@ -1,0 +1,4316 @@
+{
+ "handlers": [
+  {
+   "id": "AppsController::badge__set",
+   "canonical_url": "api/apps/badge/set",
+   "aliases": [
+    "api/apps/badge__set"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AppsController::badge__clear",
+   "canonical_url": "api/apps/badge/clear",
+   "aliases": [
+    "api/apps/badge__clear"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AppsController::badge__list",
+   "canonical_url": "api/apps/badge/list",
+   "aliases": [
+    "api/apps/badge__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AppsController::functions",
+   "canonical_url": "api/apps/functions",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AppsController::middleware",
+   "canonical_url": "api/apps/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::getMiddleware",
+   "canonical_url": "api/apps/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::callAction",
+   "canonical_url": "api/apps/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::__call",
+   "canonical_url": "api/apps/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::authorize",
+   "canonical_url": "api/apps/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::authorizeForUser",
+   "canonical_url": "api/apps/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::authorizeResource",
+   "canonical_url": "api/apps/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::dispatchSync",
+   "canonical_url": "api/apps/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::validateWith",
+   "canonical_url": "api/apps/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::validate",
+   "canonical_url": "api/apps/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::validateWithBag",
+   "canonical_url": "api/apps/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::__invoke",
+   "canonical_url": "api/apps/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AppsController::__before",
+   "canonical_url": "api/apps/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::__construct",
+   "canonical_url": "api/assistant/__construct",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::auth",
+   "canonical_url": "api/assistant/auth",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AssistantController::models",
+   "canonical_url": "api/assistant/models",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AssistantController::match_elements",
+   "canonical_url": "api/assistant/match_elements",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AssistantController::log__search",
+   "canonical_url": "api/assistant/log/search",
+   "aliases": [
+    "api/assistant/log__search"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AssistantController::feedback__save",
+   "canonical_url": "api/assistant/feedback/save",
+   "aliases": [
+    "api/assistant/feedback__save"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AssistantController::operation__dispatch",
+   "canonical_url": "api/assistant/operation/dispatch",
+   "aliases": [
+    "api/assistant/operation__dispatch"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AssistantController::operation__result",
+   "canonical_url": "api/assistant/operation/result",
+   "aliases": [
+    "api/assistant/operation__result"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AssistantController::session__list",
+   "canonical_url": "api/assistant/session/list",
+   "aliases": [
+    "api/assistant/session__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AssistantController::session__save",
+   "canonical_url": "api/assistant/session/save",
+   "aliases": [
+    "api/assistant/session__save"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AssistantController::session__delete",
+   "canonical_url": "api/assistant/session/delete",
+   "aliases": [
+    "api/assistant/session__delete"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "AssistantController::middleware",
+   "canonical_url": "api/assistant/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::getMiddleware",
+   "canonical_url": "api/assistant/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::callAction",
+   "canonical_url": "api/assistant/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::__call",
+   "canonical_url": "api/assistant/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::authorize",
+   "canonical_url": "api/assistant/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::authorizeForUser",
+   "canonical_url": "api/assistant/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::authorizeResource",
+   "canonical_url": "api/assistant/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::dispatchSync",
+   "canonical_url": "api/assistant/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::validateWith",
+   "canonical_url": "api/assistant/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::validate",
+   "canonical_url": "api/assistant/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::validateWithBag",
+   "canonical_url": "api/assistant/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::__invoke",
+   "canonical_url": "api/assistant/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "AssistantController::__before",
+   "canonical_url": "api/assistant/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::lists",
+   "canonical_url": "api/complaint/lists",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ComplaintController::submit",
+   "canonical_url": "api/complaint/submit",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ComplaintController::action",
+   "canonical_url": "api/complaint/action",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ComplaintController::middleware",
+   "canonical_url": "api/complaint/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::getMiddleware",
+   "canonical_url": "api/complaint/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::callAction",
+   "canonical_url": "api/complaint/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::__call",
+   "canonical_url": "api/complaint/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::authorize",
+   "canonical_url": "api/complaint/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::authorizeForUser",
+   "canonical_url": "api/complaint/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::authorizeResource",
+   "canonical_url": "api/complaint/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::dispatchSync",
+   "canonical_url": "api/complaint/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::validateWith",
+   "canonical_url": "api/complaint/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::validate",
+   "canonical_url": "api/complaint/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::validateWithBag",
+   "canonical_url": "api/complaint/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::__invoke",
+   "canonical_url": "api/complaint/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ComplaintController::__before",
+   "canonical_url": "api/complaint/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::departments",
+   "canonical_url": "api/contacts/departments",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ContactsController::middleware",
+   "canonical_url": "api/contacts/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::getMiddleware",
+   "canonical_url": "api/contacts/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::callAction",
+   "canonical_url": "api/contacts/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::__call",
+   "canonical_url": "api/contacts/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::authorize",
+   "canonical_url": "api/contacts/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::authorizeForUser",
+   "canonical_url": "api/contacts/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::authorizeResource",
+   "canonical_url": "api/contacts/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::dispatchSync",
+   "canonical_url": "api/contacts/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::validateWith",
+   "canonical_url": "api/contacts/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::validate",
+   "canonical_url": "api/contacts/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::validateWithBag",
+   "canonical_url": "api/contacts/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::__invoke",
+   "canonical_url": "api/contacts/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ContactsController::__before",
+   "canonical_url": "api/contacts/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::team__stats",
+   "canonical_url": "api/dashboard/team/stats",
+   "aliases": [
+    "api/dashboard/team__stats"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DashboardController::team__tasks",
+   "canonical_url": "api/dashboard/team/tasks",
+   "aliases": [
+    "api/dashboard/team__tasks"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DashboardController::middleware",
+   "canonical_url": "api/dashboard/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::getMiddleware",
+   "canonical_url": "api/dashboard/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::callAction",
+   "canonical_url": "api/dashboard/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::__call",
+   "canonical_url": "api/dashboard/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::authorize",
+   "canonical_url": "api/dashboard/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::authorizeForUser",
+   "canonical_url": "api/dashboard/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::authorizeResource",
+   "canonical_url": "api/dashboard/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::dispatchSync",
+   "canonical_url": "api/dashboard/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::validateWith",
+   "canonical_url": "api/dashboard/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::validate",
+   "canonical_url": "api/dashboard/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::validateWithBag",
+   "canonical_url": "api/dashboard/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::__invoke",
+   "canonical_url": "api/dashboard/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DashboardController::__before",
+   "canonical_url": "api/dashboard/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::lists",
+   "canonical_url": "api/dialog/lists",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::beyond",
+   "canonical_url": "api/dialog/beyond",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::search",
+   "canonical_url": "api/dialog/search",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::search__tag",
+   "canonical_url": "api/dialog/search/tag",
+   "aliases": [
+    "api/dialog/search__tag"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::one",
+   "canonical_url": "api/dialog/one",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::user",
+   "canonical_url": "api/dialog/user",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::todo",
+   "canonical_url": "api/dialog/todo",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::top",
+   "canonical_url": "api/dialog/top",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::hide",
+   "canonical_url": "api/dialog/hide",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::tel",
+   "canonical_url": "api/dialog/tel",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::open__user",
+   "canonical_url": "api/dialog/open/user",
+   "aliases": [
+    "api/dialog/open__user"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::open__event",
+   "canonical_url": "api/dialog/open/event",
+   "aliases": [
+    "api/dialog/open__event"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__list",
+   "canonical_url": "api/dialog/msg/list",
+   "aliases": [
+    "api/dialog/msg__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__latest",
+   "canonical_url": "api/dialog/msg/latest",
+   "aliases": [
+    "api/dialog/msg__latest"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__one",
+   "canonical_url": "api/dialog/msg/one",
+   "aliases": [
+    "api/dialog/msg__one"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__dot",
+   "canonical_url": "api/dialog/msg/dot",
+   "aliases": [
+    "api/dialog/msg__dot"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__read",
+   "canonical_url": "api/dialog/msg/read",
+   "aliases": [
+    "api/dialog/msg__read"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__unread",
+   "canonical_url": "api/dialog/msg/unread",
+   "aliases": [
+    "api/dialog/msg__unread"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__checked",
+   "canonical_url": "api/dialog/msg/checked",
+   "aliases": [
+    "api/dialog/msg__checked"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__stream",
+   "canonical_url": "api/dialog/msg/stream",
+   "aliases": [
+    "api/dialog/msg__stream"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__ai_generate",
+   "canonical_url": "api/dialog/msg/ai_generate",
+   "aliases": [
+    "api/dialog/msg__ai_generate"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendtext",
+   "canonical_url": "api/dialog/msg/sendtext",
+   "aliases": [
+    "api/dialog/msg__sendtext"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendnotice",
+   "canonical_url": "api/dialog/msg/sendnotice",
+   "aliases": [
+    "api/dialog/msg__sendnotice"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendtemplate",
+   "canonical_url": "api/dialog/msg/sendtemplate",
+   "aliases": [
+    "api/dialog/msg__sendtemplate"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendapprove",
+   "canonical_url": "api/dialog/msg/sendapprove",
+   "aliases": [
+    "api/dialog/msg__sendapprove"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendrecord",
+   "canonical_url": "api/dialog/msg/sendrecord",
+   "aliases": [
+    "api/dialog/msg__sendrecord"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__convertrecord",
+   "canonical_url": "api/dialog/msg/convertrecord",
+   "aliases": [
+    "api/dialog/msg__convertrecord"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendfile",
+   "canonical_url": "api/dialog/msg/sendfile",
+   "aliases": [
+    "api/dialog/msg__sendfile"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendfiles",
+   "canonical_url": "api/dialog/msg/sendfiles",
+   "aliases": [
+    "api/dialog/msg__sendfiles"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendfileid",
+   "canonical_url": "api/dialog/msg/sendfileid",
+   "aliases": [
+    "api/dialog/msg__sendfileid"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendtaskid",
+   "canonical_url": "api/dialog/msg/sendtaskid",
+   "aliases": [
+    "api/dialog/msg__sendtaskid"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendanon",
+   "canonical_url": "api/dialog/msg/sendanon",
+   "aliases": [
+    "api/dialog/msg__sendanon"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendbot",
+   "canonical_url": "api/dialog/msg/sendbot",
+   "aliases": [
+    "api/dialog/msg__sendbot"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__send_ai_assistant",
+   "canonical_url": "api/dialog/msg/send_ai_assistant",
+   "aliases": [
+    "api/dialog/msg__send_ai_assistant"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__sendlocation",
+   "canonical_url": "api/dialog/msg/sendlocation",
+   "aliases": [
+    "api/dialog/msg__sendlocation"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__readlist",
+   "canonical_url": "api/dialog/msg/readlist",
+   "aliases": [
+    "api/dialog/msg__readlist"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__detail",
+   "canonical_url": "api/dialog/msg/detail",
+   "aliases": [
+    "api/dialog/msg__detail"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__download",
+   "canonical_url": "api/dialog/msg/download",
+   "aliases": [
+    "api/dialog/msg__download"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__withdraw",
+   "canonical_url": "api/dialog/msg/withdraw",
+   "aliases": [
+    "api/dialog/msg__withdraw"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__voice2text",
+   "canonical_url": "api/dialog/msg/voice2text",
+   "aliases": [
+    "api/dialog/msg__voice2text"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__translation",
+   "canonical_url": "api/dialog/msg/translation",
+   "aliases": [
+    "api/dialog/msg__translation"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__mark",
+   "canonical_url": "api/dialog/msg/mark",
+   "aliases": [
+    "api/dialog/msg__mark"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__silence",
+   "canonical_url": "api/dialog/msg/silence",
+   "aliases": [
+    "api/dialog/msg__silence"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__forward",
+   "canonical_url": "api/dialog/msg/forward",
+   "aliases": [
+    "api/dialog/msg__forward"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__mergeforward",
+   "canonical_url": "api/dialog/msg/mergeforward",
+   "aliases": [
+    "api/dialog/msg__mergeforward"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__mergedetail",
+   "canonical_url": "api/dialog/msg/mergedetail",
+   "aliases": [
+    "api/dialog/msg__mergedetail"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__emoji",
+   "canonical_url": "api/dialog/msg/emoji",
+   "aliases": [
+    "api/dialog/msg__emoji"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__tag",
+   "canonical_url": "api/dialog/msg/tag",
+   "aliases": [
+    "api/dialog/msg__tag"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__todo",
+   "canonical_url": "api/dialog/msg/todo",
+   "aliases": [
+    "api/dialog/msg__todo"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__todolist",
+   "canonical_url": "api/dialog/msg/todolist",
+   "aliases": [
+    "api/dialog/msg__todolist"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__todoremind",
+   "canonical_url": "api/dialog/msg/todoremind",
+   "aliases": [
+    "api/dialog/msg__todoremind"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__done",
+   "canonical_url": "api/dialog/msg/done",
+   "aliases": [
+    "api/dialog/msg__done"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__color",
+   "canonical_url": "api/dialog/msg/color",
+   "aliases": [
+    "api/dialog/msg__color"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__webhookmsg2ai",
+   "canonical_url": "api/dialog/msg/webhookmsg2ai",
+   "aliases": [
+    "api/dialog/msg__webhookmsg2ai"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::group__add",
+   "canonical_url": "api/dialog/group/add",
+   "aliases": [
+    "api/dialog/group__add"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::group__edit",
+   "canonical_url": "api/dialog/group/edit",
+   "aliases": [
+    "api/dialog/group__edit"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::group__adduser",
+   "canonical_url": "api/dialog/group/adduser",
+   "aliases": [
+    "api/dialog/group__adduser"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::group__deluser",
+   "canonical_url": "api/dialog/group/deluser",
+   "aliases": [
+    "api/dialog/group__deluser"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::group__transfer",
+   "canonical_url": "api/dialog/group/transfer",
+   "aliases": [
+    "api/dialog/group__transfer"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::group__adddeputy",
+   "canonical_url": "api/dialog/group/adddeputy",
+   "aliases": [
+    "api/dialog/group__adddeputy"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::group__deldeputy",
+   "canonical_url": "api/dialog/group/deldeputy",
+   "aliases": [
+    "api/dialog/group__deldeputy"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::group__disband",
+   "canonical_url": "api/dialog/group/disband",
+   "aliases": [
+    "api/dialog/group__disband"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::group__searchuser",
+   "canonical_url": "api/dialog/group/searchuser",
+   "aliases": [
+    "api/dialog/group__searchuser"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::common__list",
+   "canonical_url": "api/dialog/common/list",
+   "aliases": [
+    "api/dialog/common__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::okr__add",
+   "canonical_url": "api/dialog/okr/add",
+   "aliases": [
+    "api/dialog/okr__add"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::okr__push",
+   "canonical_url": "api/dialog/okr/push",
+   "aliases": [
+    "api/dialog/okr__push"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__wordchain",
+   "canonical_url": "api/dialog/msg/wordchain",
+   "aliases": [
+    "api/dialog/msg__wordchain"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__vote",
+   "canonical_url": "api/dialog/msg/vote",
+   "aliases": [
+    "api/dialog/msg__vote"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__top",
+   "canonical_url": "api/dialog/msg/top",
+   "aliases": [
+    "api/dialog/msg__top"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__topinfo",
+   "canonical_url": "api/dialog/msg/topinfo",
+   "aliases": [
+    "api/dialog/msg__topinfo"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::msg__applied",
+   "canonical_url": "api/dialog/msg/applied",
+   "aliases": [
+    "api/dialog/msg__applied"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::sticker__search",
+   "canonical_url": "api/dialog/sticker/search",
+   "aliases": [
+    "api/dialog/sticker__search"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::config",
+   "canonical_url": "api/dialog/config",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::config__save",
+   "canonical_url": "api/dialog/config/save",
+   "aliases": [
+    "api/dialog/config__save"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::session__create",
+   "canonical_url": "api/dialog/session/create",
+   "aliases": [
+    "api/dialog/session__create"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::session__list",
+   "canonical_url": "api/dialog/session/list",
+   "aliases": [
+    "api/dialog/session__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::session__open",
+   "canonical_url": "api/dialog/session/open",
+   "aliases": [
+    "api/dialog/session__open"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::session__rename",
+   "canonical_url": "api/dialog/session/rename",
+   "aliases": [
+    "api/dialog/session__rename"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "DialogController::middleware",
+   "canonical_url": "api/dialog/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::getMiddleware",
+   "canonical_url": "api/dialog/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::callAction",
+   "canonical_url": "api/dialog/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::__call",
+   "canonical_url": "api/dialog/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::authorize",
+   "canonical_url": "api/dialog/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::authorizeForUser",
+   "canonical_url": "api/dialog/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::authorizeResource",
+   "canonical_url": "api/dialog/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::dispatchSync",
+   "canonical_url": "api/dialog/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::validateWith",
+   "canonical_url": "api/dialog/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::validate",
+   "canonical_url": "api/dialog/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::validateWithBag",
+   "canonical_url": "api/dialog/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::__invoke",
+   "canonical_url": "api/dialog/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "DialogController::__before",
+   "canonical_url": "api/dialog/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::collaboration__lists",
+   "canonical_url": "api/file/collaboration/lists",
+   "aliases": [
+    "api/file/collaboration__lists"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::collaboration__download",
+   "canonical_url": "api/file/collaboration/download",
+   "aliases": [
+    "api/file/collaboration__download"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::lists",
+   "canonical_url": "api/file/lists",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::one",
+   "canonical_url": "api/file/one",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::fetch",
+   "canonical_url": "api/file/fetch",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::search",
+   "canonical_url": "api/file/search",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::add",
+   "canonical_url": "api/file/add",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::copy",
+   "canonical_url": "api/file/copy",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::move",
+   "canonical_url": "api/file/move",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::remove",
+   "canonical_url": "api/file/remove",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::content",
+   "canonical_url": "api/file/content",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::content__save",
+   "canonical_url": "api/file/content/save",
+   "aliases": [
+    "api/file/content__save"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::office__token",
+   "canonical_url": "api/file/office/token",
+   "aliases": [
+    "api/file/office__token"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::content__office",
+   "canonical_url": "api/file/content/office",
+   "aliases": [
+    "api/file/content__office"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::content__upload",
+   "canonical_url": "api/file/content/upload",
+   "aliases": [
+    "api/file/content__upload"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::content__history",
+   "canonical_url": "api/file/content/history",
+   "aliases": [
+    "api/file/content__history"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::content__restore",
+   "canonical_url": "api/file/content/restore",
+   "aliases": [
+    "api/file/content__restore"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::share",
+   "canonical_url": "api/file/share",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::share__update",
+   "canonical_url": "api/file/share/update",
+   "aliases": [
+    "api/file/share__update"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::share__out",
+   "canonical_url": "api/file/share/out",
+   "aliases": [
+    "api/file/share__out"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::link",
+   "canonical_url": "api/file/link",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::download__pack",
+   "canonical_url": "api/file/download/pack",
+   "aliases": [
+    "api/file/download__pack"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileController::middleware",
+   "canonical_url": "api/file/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::getMiddleware",
+   "canonical_url": "api/file/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::callAction",
+   "canonical_url": "api/file/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::__call",
+   "canonical_url": "api/file/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::authorize",
+   "canonical_url": "api/file/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::authorizeForUser",
+   "canonical_url": "api/file/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::authorizeResource",
+   "canonical_url": "api/file/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::dispatchSync",
+   "canonical_url": "api/file/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::validateWith",
+   "canonical_url": "api/file/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::validate",
+   "canonical_url": "api/file/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::validateWithBag",
+   "canonical_url": "api/file/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::__invoke",
+   "canonical_url": "api/file/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileController::__before",
+   "canonical_url": "api/file/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "FileDavController::dav__status",
+   "canonical_url": "api/file/dav/status",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileDavController::dav__credentials",
+   "canonical_url": "api/file/dav/credentials",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileDavController::dav__create",
+   "canonical_url": "api/file/dav/create",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileDavController::dav__revoke",
+   "canonical_url": "api/file/dav/revoke",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileDavController::dav__delete",
+   "canonical_url": "api/file/dav/delete",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileDavController::dav__adminsetting",
+   "canonical_url": "api/file/dav/adminsetting",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileDavController::dav__adminstatus",
+   "canonical_url": "api/file/dav/adminstatus",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileDavController::dav__conflicts",
+   "canonical_url": "api/file/dav/conflicts",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileDavController::dav__conflictrename",
+   "canonical_url": "api/file/dav/conflictrename",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "FileDavController::dav__userrevoke",
+   "canonical_url": "api/file/dav/userrevoke",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "LicenseController::email__send",
+   "canonical_url": "api/license/email/send",
+   "aliases": [
+    "api/license/email__send"
+   ],
+   "category": "business_public",
+   "status": "USER_APPROVED_RETIRED"
+  },
+  {
+   "id": "LicenseController::login",
+   "canonical_url": "api/license/login",
+   "aliases": [],
+   "category": "business_public",
+   "status": "USER_APPROVED_RETIRED"
+  },
+  {
+   "id": "LicenseController::login__confirm",
+   "canonical_url": "api/license/login/confirm",
+   "aliases": [
+    "api/license/login__confirm"
+   ],
+   "category": "business_public",
+   "status": "USER_APPROVED_RETIRED"
+  },
+  {
+   "id": "LicenseController::trial",
+   "canonical_url": "api/license/trial",
+   "aliases": [],
+   "category": "business_public",
+   "status": "USER_APPROVED_RETIRED"
+  },
+  {
+   "id": "LicenseController::status",
+   "canonical_url": "api/license/status",
+   "aliases": [],
+   "category": "business_public",
+   "status": "USER_APPROVED_RETIRED"
+  },
+  {
+   "id": "LicenseController::refresh",
+   "canonical_url": "api/license/refresh",
+   "aliases": [],
+   "category": "business_public",
+   "status": "USER_APPROVED_RETIRED"
+  },
+  {
+   "id": "LicenseController::logout",
+   "canonical_url": "api/license/logout",
+   "aliases": [],
+   "category": "business_public",
+   "status": "USER_APPROVED_RETIRED"
+  },
+  {
+   "id": "LicenseController::middleware",
+   "canonical_url": "api/license/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::getMiddleware",
+   "canonical_url": "api/license/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::callAction",
+   "canonical_url": "api/license/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::__call",
+   "canonical_url": "api/license/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::authorize",
+   "canonical_url": "api/license/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::authorizeForUser",
+   "canonical_url": "api/license/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::authorizeResource",
+   "canonical_url": "api/license/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::dispatchSync",
+   "canonical_url": "api/license/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::validateWith",
+   "canonical_url": "api/license/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::validate",
+   "canonical_url": "api/license/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::validateWithBag",
+   "canonical_url": "api/license/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::__invoke",
+   "canonical_url": "api/license/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "LicenseController::__before",
+   "canonical_url": "api/license/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::lists",
+   "canonical_url": "api/project/lists",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::one",
+   "canonical_url": "api/project/one",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::add",
+   "canonical_url": "api/project/add",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::update",
+   "canonical_url": "api/project/update",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::user",
+   "canonical_url": "api/project/user",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::invite",
+   "canonical_url": "api/project/invite",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::invite__info",
+   "canonical_url": "api/project/invite/info",
+   "aliases": [
+    "api/project/invite__info"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::invite__join",
+   "canonical_url": "api/project/invite/join",
+   "aliases": [
+    "api/project/invite__join"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::transfer",
+   "canonical_url": "api/project/transfer",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::adddeputy",
+   "canonical_url": "api/project/adddeputy",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::deldeputy",
+   "canonical_url": "api/project/deldeputy",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::sort",
+   "canonical_url": "api/project/sort",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::user__sort",
+   "canonical_url": "api/project/user/sort",
+   "aliases": [
+    "api/project/user__sort"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::exit",
+   "canonical_url": "api/project/exit",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::archived",
+   "canonical_url": "api/project/archived",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::remove",
+   "canonical_url": "api/project/remove",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::column__lists",
+   "canonical_url": "api/project/column/lists",
+   "aliases": [
+    "api/project/column__lists"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::column__add",
+   "canonical_url": "api/project/column/add",
+   "aliases": [
+    "api/project/column__add"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::column__update",
+   "canonical_url": "api/project/column/update",
+   "aliases": [
+    "api/project/column__update"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::column__remove",
+   "canonical_url": "api/project/column/remove",
+   "aliases": [
+    "api/project/column__remove"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::column__one",
+   "canonical_url": "api/project/column/one",
+   "aliases": [
+    "api/project/column__one"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__lists",
+   "canonical_url": "api/project/task/lists",
+   "aliases": [
+    "api/project/task__lists"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::user__projects",
+   "canonical_url": "api/project/user/projects",
+   "aliases": [
+    "api/project/user__projects"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::user__tasks",
+   "canonical_url": "api/project/user/tasks",
+   "aliases": [
+    "api/project/user__tasks"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::user__counts",
+   "canonical_url": "api/project/user/counts",
+   "aliases": [
+    "api/project/user__counts"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__easylists",
+   "canonical_url": "api/project/task/easylists",
+   "aliases": [
+    "api/project/task__easylists"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__export",
+   "canonical_url": "api/project/task/export",
+   "aliases": [
+    "api/project/task__export"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__exportoverdue",
+   "canonical_url": "api/project/task/exportoverdue",
+   "aliases": [
+    "api/project/task__exportoverdue"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__down",
+   "canonical_url": "api/project/task/down",
+   "aliases": [
+    "api/project/task__down"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__one",
+   "canonical_url": "api/project/task/one",
+   "aliases": [
+    "api/project/task__one"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__subdata",
+   "canonical_url": "api/project/task/subdata",
+   "aliases": [
+    "api/project/task__subdata"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__related",
+   "canonical_url": "api/project/task/related",
+   "aliases": [
+    "api/project/task__related"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__related_delete",
+   "canonical_url": "api/project/task/related_delete",
+   "aliases": [
+    "api/project/task__related_delete"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__content",
+   "canonical_url": "api/project/task/content",
+   "aliases": [
+    "api/project/task__content"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__content_history",
+   "canonical_url": "api/project/task/content_history",
+   "aliases": [
+    "api/project/task__content_history"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__files",
+   "canonical_url": "api/project/task/files",
+   "aliases": [
+    "api/project/task__files"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__filedelete",
+   "canonical_url": "api/project/task/filedelete",
+   "aliases": [
+    "api/project/task__filedelete"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__filedetail",
+   "canonical_url": "api/project/task/filedetail",
+   "aliases": [
+    "api/project/task__filedetail"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__filedown",
+   "canonical_url": "api/project/task/filedown",
+   "aliases": [
+    "api/project/task__filedown"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__add",
+   "canonical_url": "api/project/task/add",
+   "aliases": [
+    "api/project/task__add"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__addsub",
+   "canonical_url": "api/project/task/addsub",
+   "aliases": [
+    "api/project/task__addsub"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__upgrade",
+   "canonical_url": "api/project/task/upgrade",
+   "aliases": [
+    "api/project/task__upgrade"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__update",
+   "canonical_url": "api/project/task/update",
+   "aliases": [
+    "api/project/task__update"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__dialog",
+   "canonical_url": "api/project/task/dialog",
+   "aliases": [
+    "api/project/task__dialog"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__archived",
+   "canonical_url": "api/project/task/archived",
+   "aliases": [
+    "api/project/task__archived"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__remove",
+   "canonical_url": "api/project/task/remove",
+   "aliases": [
+    "api/project/task__remove"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__resetfromlog",
+   "canonical_url": "api/project/task/resetfromlog",
+   "aliases": [
+    "api/project/task__resetfromlog"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__flow",
+   "canonical_url": "api/project/task/flow",
+   "aliases": [
+    "api/project/task__flow"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__move",
+   "canonical_url": "api/project/task/move",
+   "aliases": [
+    "api/project/task__move"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__copy",
+   "canonical_url": "api/project/task/copy",
+   "aliases": [
+    "api/project/task__copy"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__ai_generate",
+   "canonical_url": "api/project/task/ai_generate",
+   "aliases": [
+    "api/project/task__ai_generate"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::ai__generate",
+   "canonical_url": "api/project/ai/generate",
+   "aliases": [
+    "api/project/ai__generate"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::flow__list",
+   "canonical_url": "api/project/flow/list",
+   "aliases": [
+    "api/project/flow__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::flow__save",
+   "canonical_url": "api/project/flow/save",
+   "aliases": [
+    "api/project/flow__save"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::flow__delete",
+   "canonical_url": "api/project/flow/delete",
+   "aliases": [
+    "api/project/flow__delete"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::log__lists",
+   "canonical_url": "api/project/log/lists",
+   "aliases": [
+    "api/project/log__lists"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::top",
+   "canonical_url": "api/project/top",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::permission",
+   "canonical_url": "api/project/permission",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::permission__update",
+   "canonical_url": "api/project/permission/update",
+   "aliases": [
+    "api/project/permission__update"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__template_list",
+   "canonical_url": "api/project/task/template_list",
+   "aliases": [
+    "api/project/task__template_list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__template_visible",
+   "canonical_url": "api/project/task/template_visible",
+   "aliases": [
+    "api/project/task__template_visible"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__template_search",
+   "canonical_url": "api/project/task/template_search",
+   "aliases": [
+    "api/project/task__template_search"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__template_save",
+   "canonical_url": "api/project/task/template_save",
+   "aliases": [
+    "api/project/task__template_save"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__template_sort",
+   "canonical_url": "api/project/task/template_sort",
+   "aliases": [
+    "api/project/task__template_sort"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__template_delete",
+   "canonical_url": "api/project/task/template_delete",
+   "aliases": [
+    "api/project/task__template_delete"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__template_default",
+   "canonical_url": "api/project/task/template_default",
+   "aliases": [
+    "api/project/task__template_default"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::tag__save",
+   "canonical_url": "api/project/tag/save",
+   "aliases": [
+    "api/project/tag__save"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::tag__sort",
+   "canonical_url": "api/project/tag/sort",
+   "aliases": [
+    "api/project/tag__sort"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::tag__delete",
+   "canonical_url": "api/project/tag/delete",
+   "aliases": [
+    "api/project/tag__delete"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::tag__list",
+   "canonical_url": "api/project/tag/list",
+   "aliases": [
+    "api/project/tag__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__ai_apply",
+   "canonical_url": "api/project/task/ai_apply",
+   "aliases": [
+    "api/project/task__ai_apply"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::task__ai_dismiss",
+   "canonical_url": "api/project/task/ai_dismiss",
+   "aliases": [
+    "api/project/task__ai_dismiss"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectController::middleware",
+   "canonical_url": "api/project/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::getMiddleware",
+   "canonical_url": "api/project/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::callAction",
+   "canonical_url": "api/project/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::__call",
+   "canonical_url": "api/project/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::authorize",
+   "canonical_url": "api/project/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::authorizeForUser",
+   "canonical_url": "api/project/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::authorizeResource",
+   "canonical_url": "api/project/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::dispatchSync",
+   "canonical_url": "api/project/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::validateWith",
+   "canonical_url": "api/project/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::validate",
+   "canonical_url": "api/project/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::validateWithBag",
+   "canonical_url": "api/project/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::__invoke",
+   "canonical_url": "api/project/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectController::__before",
+   "canonical_url": "api/project/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::lists",
+   "canonical_url": "api/projecttaskhandoff/lists",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectTaskHandoffController::options",
+   "canonical_url": "api/projecttaskhandoff/options",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectTaskHandoffController::assign",
+   "canonical_url": "api/projecttaskhandoff/assign",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ProjectTaskHandoffController::middleware",
+   "canonical_url": "api/projecttaskhandoff/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::getMiddleware",
+   "canonical_url": "api/projecttaskhandoff/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::callAction",
+   "canonical_url": "api/projecttaskhandoff/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::__call",
+   "canonical_url": "api/projecttaskhandoff/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::authorize",
+   "canonical_url": "api/projecttaskhandoff/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::authorizeForUser",
+   "canonical_url": "api/projecttaskhandoff/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::authorizeResource",
+   "canonical_url": "api/projecttaskhandoff/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::dispatchSync",
+   "canonical_url": "api/projecttaskhandoff/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::validateWith",
+   "canonical_url": "api/projecttaskhandoff/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::validate",
+   "canonical_url": "api/projecttaskhandoff/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::validateWithBag",
+   "canonical_url": "api/projecttaskhandoff/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::__invoke",
+   "canonical_url": "api/projecttaskhandoff/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ProjectTaskHandoffController::__before",
+   "canonical_url": "api/projecttaskhandoff/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::checkin__install",
+   "canonical_url": "api/public/checkin/install",
+   "aliases": [
+    "api/public/checkin__install"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "PublicController::checkin__report",
+   "canonical_url": "api/public/checkin/report",
+   "aliases": [
+    "api/public/checkin__report"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "PublicController::middleware",
+   "canonical_url": "api/public/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::getMiddleware",
+   "canonical_url": "api/public/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::callAction",
+   "canonical_url": "api/public/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::__call",
+   "canonical_url": "api/public/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::authorize",
+   "canonical_url": "api/public/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::authorizeForUser",
+   "canonical_url": "api/public/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::authorizeResource",
+   "canonical_url": "api/public/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::dispatchSync",
+   "canonical_url": "api/public/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::validateWith",
+   "canonical_url": "api/public/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::validate",
+   "canonical_url": "api/public/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::validateWithBag",
+   "canonical_url": "api/public/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::__invoke",
+   "canonical_url": "api/public/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "PublicController::__before",
+   "canonical_url": "api/public/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::my",
+   "canonical_url": "api/report/my",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ReportController::receive",
+   "canonical_url": "api/report/receive",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ReportController::store",
+   "canonical_url": "api/report/store",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ReportController::template",
+   "canonical_url": "api/report/template",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ReportController::detail",
+   "canonical_url": "api/report/detail",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ReportController::analysave",
+   "canonical_url": "api/report/analysave",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ReportController::mark",
+   "canonical_url": "api/report/mark",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ReportController::share",
+   "canonical_url": "api/report/share",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ReportController::last_submitter",
+   "canonical_url": "api/report/last_submitter",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ReportController::unread",
+   "canonical_url": "api/report/unread",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ReportController::read",
+   "canonical_url": "api/report/read",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "ReportController::middleware",
+   "canonical_url": "api/report/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::getMiddleware",
+   "canonical_url": "api/report/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::callAction",
+   "canonical_url": "api/report/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::__call",
+   "canonical_url": "api/report/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::authorize",
+   "canonical_url": "api/report/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::authorizeForUser",
+   "canonical_url": "api/report/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::authorizeResource",
+   "canonical_url": "api/report/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::dispatchSync",
+   "canonical_url": "api/report/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::validateWith",
+   "canonical_url": "api/report/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::validate",
+   "canonical_url": "api/report/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::validateWithBag",
+   "canonical_url": "api/report/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::__invoke",
+   "canonical_url": "api/report/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "ReportController::__before",
+   "canonical_url": "api/report/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::contact",
+   "canonical_url": "api/search/contact",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SearchController::project",
+   "canonical_url": "api/search/project",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SearchController::task",
+   "canonical_url": "api/search/task",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SearchController::file",
+   "canonical_url": "api/search/file",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SearchController::message",
+   "canonical_url": "api/search/message",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SearchController::middleware",
+   "canonical_url": "api/search/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::getMiddleware",
+   "canonical_url": "api/search/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::callAction",
+   "canonical_url": "api/search/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::__call",
+   "canonical_url": "api/search/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::authorize",
+   "canonical_url": "api/search/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::authorizeForUser",
+   "canonical_url": "api/search/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::authorizeResource",
+   "canonical_url": "api/search/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::dispatchSync",
+   "canonical_url": "api/search/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::validateWith",
+   "canonical_url": "api/search/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::validate",
+   "canonical_url": "api/search/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::validateWithBag",
+   "canonical_url": "api/search/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::__invoke",
+   "canonical_url": "api/search/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SearchController::__before",
+   "canonical_url": "api/search/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::setting",
+   "canonical_url": "api/system/setting",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::setting__email",
+   "canonical_url": "api/system/setting/email",
+   "aliases": [
+    "api/system/setting__email"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::setting__meeting",
+   "canonical_url": "api/system/setting/meeting",
+   "aliases": [
+    "api/system/setting__meeting"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::setting__ai",
+   "canonical_url": "api/system/setting/ai",
+   "aliases": [
+    "api/system/setting__ai"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::setting__aibot",
+   "canonical_url": "api/system/setting/aibot",
+   "aliases": [
+    "api/system/setting__aibot"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::setting__aibot_models",
+   "canonical_url": "api/system/setting/aibot_models",
+   "aliases": [
+    "api/system/setting__aibot_models"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::setting__aibot_defmodels",
+   "canonical_url": "api/system/setting/aibot_defmodels",
+   "aliases": [
+    "api/system/setting__aibot_defmodels"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::setting__checkin",
+   "canonical_url": "api/system/setting/checkin",
+   "aliases": [
+    "api/system/setting__checkin"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::setting__apppush",
+   "canonical_url": "api/system/setting/apppush",
+   "aliases": [
+    "api/system/setting__apppush"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::setting__thirdaccess",
+   "canonical_url": "api/system/setting/thirdaccess",
+   "aliases": [
+    "api/system/setting__thirdaccess"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::setting__file",
+   "canonical_url": "api/system/setting/file",
+   "aliases": [
+    "api/system/setting__file"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::demo",
+   "canonical_url": "api/system/demo",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::priority",
+   "canonical_url": "api/system/priority",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::microapp_menu",
+   "canonical_url": "api/system/microapp_menu",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::column__template",
+   "canonical_url": "api/system/column/template",
+   "aliases": [
+    "api/system/column__template"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::license",
+   "canonical_url": "api/system/license",
+   "aliases": [],
+   "category": "business_public",
+   "status": "USER_APPROVED_RETIRED"
+  },
+  {
+   "id": "SystemController::get__info",
+   "canonical_url": "api/system/get/info",
+   "aliases": [
+    "api/system/get__info"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::get__ip",
+   "canonical_url": "api/system/get/ip",
+   "aliases": [
+    "api/system/get__ip"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::get__cnip",
+   "canonical_url": "api/system/get/cnip",
+   "aliases": [
+    "api/system/get__cnip"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::imgupload",
+   "canonical_url": "api/system/imgupload",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::imgview",
+   "canonical_url": "api/system/imgview",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::fileupload",
+   "canonical_url": "api/system/fileupload",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::email__check",
+   "canonical_url": "api/system/email/check",
+   "aliases": [
+    "api/system/email__check"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::checkin__export",
+   "canonical_url": "api/system/checkin/export",
+   "aliases": [
+    "api/system/checkin__export"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::checkin__down",
+   "canonical_url": "api/system/checkin/down",
+   "aliases": [
+    "api/system/checkin__down"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::version",
+   "canonical_url": "api/system/version",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::prefetch",
+   "canonical_url": "api/system/prefetch",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "SystemController::middleware",
+   "canonical_url": "api/system/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::getMiddleware",
+   "canonical_url": "api/system/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::callAction",
+   "canonical_url": "api/system/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::__call",
+   "canonical_url": "api/system/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::authorize",
+   "canonical_url": "api/system/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::authorizeForUser",
+   "canonical_url": "api/system/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::authorizeResource",
+   "canonical_url": "api/system/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::dispatchSync",
+   "canonical_url": "api/system/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::validateWith",
+   "canonical_url": "api/system/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::validate",
+   "canonical_url": "api/system/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::validateWithBag",
+   "canonical_url": "api/system/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::__invoke",
+   "canonical_url": "api/system/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "SystemController::__before",
+   "canonical_url": "api/system/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::middleware",
+   "canonical_url": "api/test/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::getMiddleware",
+   "canonical_url": "api/test/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::callAction",
+   "canonical_url": "api/test/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::__call",
+   "canonical_url": "api/test/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::authorize",
+   "canonical_url": "api/test/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::authorizeForUser",
+   "canonical_url": "api/test/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::authorizeResource",
+   "canonical_url": "api/test/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::dispatchSync",
+   "canonical_url": "api/test/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::validateWith",
+   "canonical_url": "api/test/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::validate",
+   "canonical_url": "api/test/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::validateWithBag",
+   "canonical_url": "api/test/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::__invoke",
+   "canonical_url": "api/test/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "TestController::__before",
+   "canonical_url": "api/test/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::init",
+   "canonical_url": "api/upload/init",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UploadController::chunk",
+   "canonical_url": "api/upload/chunk",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UploadController::merge",
+   "canonical_url": "api/upload/merge",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UploadController::cancel",
+   "canonical_url": "api/upload/cancel",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UploadController::middleware",
+   "canonical_url": "api/upload/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::getMiddleware",
+   "canonical_url": "api/upload/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::callAction",
+   "canonical_url": "api/upload/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::__call",
+   "canonical_url": "api/upload/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::authorize",
+   "canonical_url": "api/upload/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::authorizeForUser",
+   "canonical_url": "api/upload/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::authorizeResource",
+   "canonical_url": "api/upload/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::dispatchSync",
+   "canonical_url": "api/upload/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::validateWith",
+   "canonical_url": "api/upload/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::validate",
+   "canonical_url": "api/upload/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::validateWithBag",
+   "canonical_url": "api/upload/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::__invoke",
+   "canonical_url": "api/upload/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UploadController::__before",
+   "canonical_url": "api/upload/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::login",
+   "canonical_url": "api/users/login",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::login__qrcode",
+   "canonical_url": "api/users/login/qrcode",
+   "aliases": [
+    "api/users/login__qrcode"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::login__needcode",
+   "canonical_url": "api/users/login/needcode",
+   "aliases": [
+    "api/users/login__needcode"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::login__codeimg",
+   "canonical_url": "api/users/login/codeimg",
+   "aliases": [
+    "api/users/login__codeimg"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::login__codejson",
+   "canonical_url": "api/users/login/codejson",
+   "aliases": [
+    "api/users/login__codejson"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::logout",
+   "canonical_url": "api/users/logout",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::token__expire",
+   "canonical_url": "api/users/token/expire",
+   "aliases": [
+    "api/users/token__expire"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::reg__needinvite",
+   "canonical_url": "api/users/reg/needinvite",
+   "aliases": [
+    "api/users/reg__needinvite"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::info",
+   "canonical_url": "api/users/info",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::info__managed_departments",
+   "canonical_url": "api/users/info/managed_departments",
+   "aliases": [
+    "api/users/info__managed_departments"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::info__departments",
+   "canonical_url": "api/users/info/departments",
+   "aliases": [
+    "api/users/info__departments"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::editdata",
+   "canonical_url": "api/users/editdata",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::editpass",
+   "canonical_url": "api/users/editpass",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::search",
+   "canonical_url": "api/users/search",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::search__ai",
+   "canonical_url": "api/users/search/ai",
+   "aliases": [
+    "api/users/search__ai"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::basic",
+   "canonical_url": "api/users/basic",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::extra",
+   "canonical_url": "api/users/extra",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::lists",
+   "canonical_url": "api/users/lists",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::operation",
+   "canonical_url": "api/users/operation",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::createuser",
+   "canonical_url": "api/users/createuser",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::import__preview",
+   "canonical_url": "api/users/import/preview",
+   "aliases": [
+    "api/users/import__preview"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::import",
+   "canonical_url": "api/users/import",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::import__template",
+   "canonical_url": "api/users/import/template",
+   "aliases": [
+    "api/users/import__template"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::email__verification",
+   "canonical_url": "api/users/email/verification",
+   "aliases": [
+    "api/users/email__verification"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::umeng__alias",
+   "canonical_url": "api/users/umeng/alias",
+   "aliases": [
+    "api/users/umeng__alias"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::meeting__open",
+   "canonical_url": "api/users/meeting/open",
+   "aliases": [
+    "api/users/meeting__open"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::tags__lists",
+   "canonical_url": "api/users/tags/lists",
+   "aliases": [
+    "api/users/tags__lists"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::tags__add",
+   "canonical_url": "api/users/tags/add",
+   "aliases": [
+    "api/users/tags__add"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::tags__update",
+   "canonical_url": "api/users/tags/update",
+   "aliases": [
+    "api/users/tags__update"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::tags__delete",
+   "canonical_url": "api/users/tags/delete",
+   "aliases": [
+    "api/users/tags__delete"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::tags__recognize",
+   "canonical_url": "api/users/tags/recognize",
+   "aliases": [
+    "api/users/tags__recognize"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::meeting__link",
+   "canonical_url": "api/users/meeting/link",
+   "aliases": [
+    "api/users/meeting__link"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::meeting__tourist",
+   "canonical_url": "api/users/meeting/tourist",
+   "aliases": [
+    "api/users/meeting__tourist"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::meeting__invitation",
+   "canonical_url": "api/users/meeting/invitation",
+   "aliases": [
+    "api/users/meeting__invitation"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::email__send",
+   "canonical_url": "api/users/email/send",
+   "aliases": [
+    "api/users/email__send"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::email__edit",
+   "canonical_url": "api/users/email/edit",
+   "aliases": [
+    "api/users/email__edit"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::delete__account",
+   "canonical_url": "api/users/delete/account",
+   "aliases": [
+    "api/users/delete__account"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::department__list",
+   "canonical_url": "api/users/department/list",
+   "aliases": [
+    "api/users/department__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::department__add",
+   "canonical_url": "api/users/department/add",
+   "aliases": [
+    "api/users/department__add"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::department__adddeputy",
+   "canonical_url": "api/users/department/adddeputy",
+   "aliases": [
+    "api/users/department__adddeputy"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::department__deldeputy",
+   "canonical_url": "api/users/department/deldeputy",
+   "aliases": [
+    "api/users/department__deldeputy"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::department__del",
+   "canonical_url": "api/users/department/del",
+   "aliases": [
+    "api/users/department__del"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::department__sync",
+   "canonical_url": "api/users/department/sync",
+   "aliases": [
+    "api/users/department__sync"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::checkin__get",
+   "canonical_url": "api/users/checkin/get",
+   "aliases": [
+    "api/users/checkin__get"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::checkin__save",
+   "canonical_url": "api/users/checkin/save",
+   "aliases": [
+    "api/users/checkin__save"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::checkin__list",
+   "canonical_url": "api/users/checkin/list",
+   "aliases": [
+    "api/users/checkin__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::socket__status",
+   "canonical_url": "api/users/socket/status",
+   "aliases": [
+    "api/users/socket__status"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::key__client",
+   "canonical_url": "api/users/key/client",
+   "aliases": [
+    "api/users/key__client"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::bot__list",
+   "canonical_url": "api/users/bot/list",
+   "aliases": [
+    "api/users/bot__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::bot__info",
+   "canonical_url": "api/users/bot/info",
+   "aliases": [
+    "api/users/bot__info"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::bot__edit",
+   "canonical_url": "api/users/bot/edit",
+   "aliases": [
+    "api/users/bot__edit"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::bot__delete",
+   "canonical_url": "api/users/bot/delete",
+   "aliases": [
+    "api/users/bot__delete"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::share__list",
+   "canonical_url": "api/users/share/list",
+   "aliases": [
+    "api/users/share__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::annual__report",
+   "canonical_url": "api/users/annual/report",
+   "aliases": [
+    "api/users/annual__report"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::device__list",
+   "canonical_url": "api/users/device/list",
+   "aliases": [
+    "api/users/device__list"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::device__logout",
+   "canonical_url": "api/users/device/logout",
+   "aliases": [
+    "api/users/device__logout"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::device__edit",
+   "canonical_url": "api/users/device/edit",
+   "aliases": [
+    "api/users/device__edit"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::task__browse",
+   "canonical_url": "api/users/task/browse",
+   "aliases": [
+    "api/users/task__browse"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::task__browse_save",
+   "canonical_url": "api/users/task/browse_save",
+   "aliases": [
+    "api/users/task__browse_save"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::task__browse_clean",
+   "canonical_url": "api/users/task/browse_clean",
+   "aliases": [
+    "api/users/task__browse_clean"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::recent__browse",
+   "canonical_url": "api/users/recent/browse",
+   "aliases": [
+    "api/users/recent__browse"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::recent__delete",
+   "canonical_url": "api/users/recent/delete",
+   "aliases": [
+    "api/users/recent__delete"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::appsort",
+   "canonical_url": "api/users/appsort",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::appsort__save",
+   "canonical_url": "api/users/appsort/save",
+   "aliases": [
+    "api/users/appsort__save"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::favorites",
+   "canonical_url": "api/users/favorites",
+   "aliases": [],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::favorite__toggle",
+   "canonical_url": "api/users/favorite/toggle",
+   "aliases": [
+    "api/users/favorite__toggle"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::favorite__remark",
+   "canonical_url": "api/users/favorite/remark",
+   "aliases": [
+    "api/users/favorite__remark"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::favorites__clean",
+   "canonical_url": "api/users/favorites/clean",
+   "aliases": [
+    "api/users/favorites__clean"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::favorite__check",
+   "canonical_url": "api/users/favorite/check",
+   "aliases": [
+    "api/users/favorite__check"
+   ],
+   "category": "business_public",
+   "status": "INSTALLED_IMPLEMENTATION_NOT_VERIFIED"
+  },
+  {
+   "id": "UsersController::middleware",
+   "canonical_url": "api/users/middleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::getMiddleware",
+   "canonical_url": "api/users/getMiddleware",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::callAction",
+   "canonical_url": "api/users/callAction",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::__call",
+   "canonical_url": "api/users/__call",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::authorize",
+   "canonical_url": "api/users/authorize",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::authorizeForUser",
+   "canonical_url": "api/users/authorizeForUser",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::authorizeResource",
+   "canonical_url": "api/users/authorizeResource",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::dispatchSync",
+   "canonical_url": "api/users/dispatchSync",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::validateWith",
+   "canonical_url": "api/users/validateWith",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::validate",
+   "canonical_url": "api/users/validate",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::validateWithBag",
+   "canonical_url": "api/users/validateWithBag",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::__invoke",
+   "canonical_url": "api/users/__invoke",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  },
+  {
+   "id": "UsersController::__before",
+   "canonical_url": "api/users/__before",
+   "aliases": [],
+   "category": "accidental_inherited_or_framework",
+   "status": "REJECTED_EXPLICIT_ALLOWLIST"
+  }
+ ]
+}

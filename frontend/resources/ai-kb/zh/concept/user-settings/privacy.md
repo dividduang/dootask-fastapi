@@ -44,7 +44,7 @@ DooTask 在「个人设置」中聚合了与个人隐私相关的入口，主要
    - 系统开启邮箱验证时：发送验证码（`UserEmailVerification` 场景 3）
    - 未开启时：输入当前登录密码
 3. 系统先以 `type=warning` 做预检（防误触）
-4. 再以 `type=confirm` 真正执行，调用 `User::deleteUser($reason)`
+4. 再以 `type=confirm` 真正执行，调用后端的删除账号接口
 
 ## 注销后的数据处理
 

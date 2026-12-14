@@ -14,12 +14,11 @@ aliases:
 related_tools: []
 related_pages: [setting]
 prerequisites:
-  - 需要知道当前旧密码（忘记请走找回密码流程）
+  - 需要知道当前旧密码（忘记请联系管理员重置）
 negative:
-  - 修改密码不支持只改新密码不输旧密码（除非走找回密码邮件流程）
+  - 修改密码不支持只改新密码不输旧密码
   - 新旧密码不能相同
   - LDAP 用户改密码会同步回 LDAP；如 LDAP 服务异常会改失败
-  - 体验账号 / 演示账号（`checkSystem`）禁止修改密码
 last_verified: v1.7.90
 ---
 
@@ -39,7 +38,7 @@ last_verified: v1.7.90
 
 ## 密码策略
 
-后端 `User::passwordPolicy` 强制校验，常见规则：
+后端强制校验，常见规则：
 
 - 至少 6 位
 - 不能与旧密码相同
@@ -54,7 +53,7 @@ last_verified: v1.7.90
 
 ## 找不回旧密码
 
-走登录页「忘记密码」邮件验证码重置，不走本流程。详细见账号模块。
+没有自助找回，请联系系统管理员重置，见 [[common-faq.account-forget-password.faq]]。
 
 ## 相关
 

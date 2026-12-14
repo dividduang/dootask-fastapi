@@ -45,7 +45,7 @@ last_verified: v1.8.89
 | `invite` | 仍可注册，但注册时必须填邀请码 |
 | `close` | 禁止注册，登录页不显示注册入口 |
 
-`reg=invite` 时下方显示「邀请码」输入框，对应 `reg_invite`。留空保存后系统会自动生成一个随机邀请码（用 `Base::generatePassword()`），不会真的"无码可用"。
+`reg=invite` 时下方显示「邀请码」输入框，对应 `reg_invite`。留空保存后系统会自动生成一个随机邀请码，不会真的"无码可用"。
 
 ## reg_identity：新注册用户身份
 仅在 `reg` 为 `open` 或 `invite` 时显示。

@@ -41,7 +41,7 @@ DooTask 主程序没有把「合规」做成单独菜单，但通过多个分散
 | 加密传输 | HTTPS（需自配 Nginx 证书） | 部署阶段 |
 
 ## 删除请求（GDPR 第 17 条）
-用户被删除时，主程序会调用 `Apps::dispatchUserHook($user, 'user_offboard')`，把删除事件以 `event_type=delete` 推送到 appstore 微服务，由各插件自行清理用户数据。具体执行情况依赖每个插件实现。
+用户被删除时，主程序会调用 `dispatch_user_hook`（`user_offboard`），把删除事件以 `event_type=delete` 推送到 appstore 微服务，由各插件自行清理用户数据。具体执行情况依赖每个插件实现。
 
 ## 不支持
 - 没有内置的合规配置面板

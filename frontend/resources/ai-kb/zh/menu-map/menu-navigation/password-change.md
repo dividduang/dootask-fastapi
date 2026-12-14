@@ -14,8 +14,8 @@ related_tools: []
 related_pages: [setting]
 prerequisites: []
 negative:
-  - 忘记密码 / 重置密码（未登录场景）走登录页「忘记密码」流程，不走个人设置
-  - LDAP / OAuth 账号通常无法在 DooTask 内改密，需到上游系统
+  - 忘记密码（未登录场景）没有自助流程，只能联系管理员重置
+  - LDAP 账号在 DooTask 内改密码会写回目录服务
 last_verified: v1.7.90
 ---
 
@@ -36,7 +36,7 @@ last_verified: v1.7.90
 
 ## 权限要求
 - 所有登录用户可改自己密码
-- LDAP / 第三方登录账号通常不可改
+- LDAP 账号改密码会写回目录服务
 
 ## 相关
 - 详细步骤：[[user-settings.password.howto]]

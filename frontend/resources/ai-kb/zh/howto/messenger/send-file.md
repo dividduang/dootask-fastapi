@@ -16,7 +16,7 @@ related_tools: [send_message, search_files]
 related_pages: [messenger, dialog_chat]
 prerequisites: []
 negative:
-  - 单个文件大小受系统设置 file_upload_limit 限制（默认无单独限制，按 PHP 上传配置 ）
+  - 单个文件大小受系统设置 file_upload_limit 限制（MB，默认 1024，即 1G）；10MB 及以上自动分片上传
   - 不支持文件夹直接拖入，需要逐个或压缩后上传
   - 不支持已删除文件 ID 复用（通过 sendfileid 发送已删除文件会失败）
 last_verified: v1.8.89
@@ -24,7 +24,7 @@ last_verified: v1.8.89
 
 # 发送文件消息
 
-发送文件（sendfile）支持拖拽、点击附件按钮、粘贴 / 截图、从「我的文件」选择等多种方式。文件保存到 `uploads/chat/yyyymm/dialog_id/` 目录。
+发送文件（sendfile）支持拖拽、点击附件按钮、粘贴 / 截图、从「我的文件」选择等多种方式。文件内容按内容哈希存进应用数据卷的 `blobs/` 目录，消息里保存的是带授权 key 的 `/api/file/bytes?key=…` 下载链接（每个会话一条）。
 
 ## 入口
 

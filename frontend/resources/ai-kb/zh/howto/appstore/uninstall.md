@@ -36,14 +36,13 @@ last_verified: v1.7.90
 5. 刷新「应用」页，对应菜单消失
 
 ## 卸载做了什么
-- 在 `docker/appstore/config/{appId}/config.yml` 更新 `status` 字段（非 `installed`）
+- 在 `APPSTORE_ROOT/config/{appId}/config.yml`（容器内默认 `/data/appstore`）更新 `status` 字段（非 `installed`）
 - 调 `docker compose down` 停掉对应容器
-- 触发主程序缓存失效：`RequestContext::save('app_installed_xxx', false)`
-- 之后所有对该插件的后端调用会被 `Apps::isInstalledThrow()` 拦截，抛 ApiException
+- 之后所有对该插件的后端调用都会报「应用「X」未安装」
 
 ## 卸载会影响的数据
 取决于插件实现：
-- 多数官方插件停容器但保留 `docker/appstore/apps/{appId}/data/` 数据目录
+- 多数官方插件停容器但保留 `APPSTORE_ROOT/apps/{appId}/data/` 数据目录
 - 重新安装通常能恢复数据
 - 若要彻底删数据，需要手动到服务器删 `data/` 目录（不可逆，做之前先备份）
 

@@ -18,7 +18,7 @@ prerequisites:
   - 当前账号必须是系统管理员（identity 含 admin）
 negative:
   - 普通用户没有「系统设置」入口，左侧栏看不到
-  - 部分子项（如 LDAP / License）需要进一步的权限或环境支持
+  - 部分子项（如 LDAP）需要进一步的权限或环境支持
 last_verified: v1.7.90
 ---
 
@@ -44,11 +44,9 @@ last_verified: v1.7.90
 - **文件** — 文件打包下载权限：[[system-setting.file.howto]]
 - **任务优先级** — 自定义颜色与天数：[[system-setting.priority.howto]]
 - **列模板** — 创建项目时可选的预置列：[[system-setting.column-template.howto]]
-- **License** — 终端授权：[[license.howto]]
 
 ## 权限要求
 - 需要 `admin` 身份才能进入
-- 部分服务（License）仅超管可改
 
 ## 不支持
 - 普通成员（end-user）无入口

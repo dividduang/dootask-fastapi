@@ -44,7 +44,7 @@ last_verified: v1.7.90
 
 ## 失败排查
 - 镜像源不通：检查服务器到镜像源网络
-- 端口冲突：检查 `docker/appstore/apps/<id>/docker-compose.yml`
+- 端口冲突：检查 `APPSTORE_ROOT/apps/<id>/docker-compose.yml`
 - 个别插件（如 OKR）有专属的安装失败排查说明，随对应插件知识库提供
 
 ## 不支持

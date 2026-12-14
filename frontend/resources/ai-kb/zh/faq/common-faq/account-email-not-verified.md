@@ -1,6 +1,6 @@
 ---
 id: common-faq.account-email-not-verified.faq
-title: 邮箱验证邮件 / 找回密码邮件收不到
+title: 邮箱验证邮件收不到
 type: faq
 feature: common-faq
 scope: end-user
@@ -8,7 +8,6 @@ locale: zh
 aliases:
   - 收不到邮件
   - 邮箱验证邮件没收到
-  - 找回密码邮件
   - SMTP 没配
   - 注册邮件
   - 邮件不到
@@ -18,16 +17,15 @@ related_pages: []
 prerequisites: []
 negative:
   - 若管理员未配置 SMTP，所有用户都不会收到任何系统邮件
-  - 验证码 / 找回链接有时效，超过 10-30 分钟过期需重发
+  - 验证码 / 验证链接 30 分钟内有效，过期需重发
   - 邮箱地址错了 DooTask 不会有任何提示，邮件直接投递不到
 last_verified: v1.7.90
 ---
 
-# 邮箱验证邮件 / 找回密码邮件收不到
+# 邮箱验证邮件收不到
 
 ## 问题
 - 注册后没收到验证邮件
-- 「忘记密码」后没收到重置邮件
 - 任何系统通知邮件都没有
 
 ## 排查（按顺序）
@@ -49,7 +47,7 @@ Gmail 搜索栏输入 `from:noreply` 或发件人域名；把发件人加白名�
 - 防火墙挡了 25 / 465 / 587 端口（云服务器默认封 25）
 
 **重新触发**
-- 「忘记密码」可重新点，会重发
+- 重新登录一次会重发验证邮件（30 分钟内不重复发）
 - 注册后登录页有「重新发送验证邮件」入口
 
 ## 兜底
@@ -61,6 +59,6 @@ Gmail 搜索栏输入 `from:noreply` 或发件人域名；把发件人加白名�
 - 不要让管理员把 SMTP 密码贴到公开聊天 / 截图
 
 ## 相关
-- 找回密码：[[common-faq.account-forget-password.faq]]
+- 忘记密码：[[common-faq.account-forget-password.faq]]
 - 邮件配置：[[email-notice.config.howto]]
 - 邮件排错：[[email-notice.troubleshoot.faq]]

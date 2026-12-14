@@ -24,7 +24,7 @@ last_verified: v1.7.90
 # 管理员应用对谁可见
 
 ## 定义
-应用中心「管理员」分区（Admin row）只对系统管理员渲染，判断字段是前端 Vuex 的 `userIsAdmin`，对应后端 `User::isAdmin()`。普通成员、临时帐号、部门负责人均看不到这块。
+应用中心「管理员」分区（Admin row）只对系统管理员渲染，判断字段是前端 Vuex 的 `userIsAdmin`，后端按账号身份里是否带 `admin` 判断。普通成员、临时帐号、部门负责人均看不到这块。
 
 ## 判定逻辑
 - 后端：用户 `identity` 字段包含 `admin` → `isAdmin() = true`

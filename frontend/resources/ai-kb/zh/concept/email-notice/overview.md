@@ -32,7 +32,7 @@ last_verified: v1.7.90
 - **全局开关**：未配 SMTP 时邮件链路不工作（不报错，也不发出）
 - **注册验证**：`reg_verify` = open 时新注册账号需邮箱验证才能登录，修改邮箱/删除账号也走验证码
 - **未读消息提醒**：`notice_msg` = open 时按时间范围 `msg_unread_time_ranges` 把未读消息汇总成邮件发送
-- **忽略地址**：`ignore_addr` 列表中的邮箱永远不收邮件（如内部测试号、机器人号）
+- **忽略地址**：`ignore_addr` 列表里的地址在「邮件发送测试」时会被拒绝；验证码与未读提醒邮件不查这个列表
 - **发件人**：系统别名（System Alias）+ SMTP 账号，如 `Task <noreply@example.com>`
 
 ## 触发邮件的场景

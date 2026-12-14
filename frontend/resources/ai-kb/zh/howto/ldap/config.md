@@ -27,7 +27,7 @@ negative:
   - 端口未填或非法时会被强制设为 389
   - 登录属性枚举受限，不在白名单内的值会回退为 cn
   - 测试连接接口只对当前请求生效，不会落库
-last_verified: v1.7.90
+last_verified: v1.9.66
 ---
 
 # 配置 LDAP
@@ -41,7 +41,7 @@ last_verified: v1.7.90
 | 字段 | 含义 | 备注 |
 |---|---|---|
 | ldap_open | 总开关 | open / close |
-| ldap_host | 服务器域名/IP | 不带 schema |
+| ldap_host | 服务器域名/IP | 带 `ldaps://` 前缀时启用 SSL |
 | ldap_port | 端口 | 默认 389（LDAPS 一般 636）|
 | ldap_user_dn | 管理员 Bind DN | 如 cn=admin,dc=example,dc=com |
 | ldap_password | 管理员密码 | 不可明文展示在前端 |
@@ -59,17 +59,17 @@ last_verified: v1.7.90
 4. 选择登录属性：
    - 标准 OpenLDAP：通常 `cn` 或 `uid`
    - Windows AD：通常 `sAMAccountName`（用户登录名）或 `userPrincipalName`（user@domain）
-5. 是否同步本地：本地账号反向写入 LDAP 时打开（仅在登录/注册触发，不主动批量推送）
-6. 点击「测试」按钮（前端调用 `type=testldap`）：
+5. 是否同步本地：本地账号反向写入 LDAP 时打开（仅在登录时触发，不主动批量推送）
+6. 点击「测试链接」按钮（前端调用 `type=testldap`）：
    - 不入库，只用当前表单字段尝试用管理员 DN + 密码做 Bind
    - 成功 →「验证通过」
-   - 失败 →「验证失败」（带 LDAP 异常）
+   - 失败 →「LDAP连接或认证失败」或「LDAP服务未配置」
 7. 测试通过后点击「保存」（`type=save`）
 
 ## 测试连接细节
-`type=testldap` 调用 `LdapRecord` 的 `Container::getDefaultConnection()` 临时设置参数 → `auth()->attempt(user_dn, password)`：
-- 成功：返回成功消息
-- 失败：捕获 `LdapRecordException` 返回错误消息 + 默认连接配置（便于排查）
+`type=testldap` 用当前表单里的地址、端口、Bind DN、密码建立一次连接并绑定：
+- 成功：返回「验证通过」
+- 失败：返回「LDAP连接或认证失败」；地址、Bind DN 或密码为空时返回「LDAP服务未配置」
 
 具体排错见 [[ldap.troubleshoot.faq]]。
 

@@ -40,12 +40,11 @@ last_verified: v1.9.36
 - 语言设置 → [[user-settings.language.howto]]
 - 主题设置 → [[user-settings.theme.howto]]
 - 键盘设置（仅 Electron / 移动端）→ [[user-settings.shortcut.concept]]
-- 系统设置 / License Key（仅系统管理员可见）
-- 系统更新（仅系统管理员可见，有系统新版本时显示新版本号）→ [[system-update.online-update.howto]]
-- 更新日志（桌面端有新版本时显示为「更新客户端」，点击打开客户端更新弹窗） / 版本 / 登录设备 / 清除缓存 / 退出登录
+- 系统设置（仅系统管理员可见）
+- 版本 / 登录设备 / 清除缓存 / 退出登录
 
 ## 权限要求
 
 - 所有登录用户可见
-- 「系统设置」「License Key」「系统更新」需 `userIsAdmin`
+- 「系统设置」需 `userIsAdmin`
 - 「删除帐号」仅 EEUI 移动端（自助注销入口）

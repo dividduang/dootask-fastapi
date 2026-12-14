@@ -16,7 +16,7 @@ import pymysql
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'http://127.0.0.1:18080'
-OUT = ROOT / 'docs/evidence/qa-backend'
+OUT = ROOT / '.runtime/qa-backend'
 STATE = ROOT / '.runtime/backend-core-state.json'
 accounts = json.loads((ROOT / '.runtime/qa-accounts.json').read_text())
 records = []
@@ -121,5 +121,6 @@ try:
     records.append({'persistent_state':state,'database':db_rows('SELECT id,name FROM projects WHERE id=%s',(state['project_id'],)), 'result':'PASS'})
 finally:
     name = 'core-readback.json' if '--readback' in sys.argv else 'core-http.json'
+    OUT.mkdir(parents=True, exist_ok=True)
     (OUT/name).write_text(json.dumps(records,ensure_ascii=False,indent=2,default=str),encoding='utf-8')
 print('Core real HTTP '+('readback' if '--readback' in sys.argv else 'scenario')+' passed')

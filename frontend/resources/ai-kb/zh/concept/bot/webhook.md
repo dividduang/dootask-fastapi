@@ -30,7 +30,7 @@ last_verified: v1.7.90
 Webhook 是把「机器人收到的事件」用 HTTP POST 推到外部服务的地址。外部服务回 `{"code":200,"message":"..."}` 时，DooTask 会把 `message` 作为机器人的文本回复发回会话。
 
 ## 可订阅事件
-后端常量见 `App\Models\UserBot`：
+后端 `webhook_events` 允许的事件：
 
 | 事件 key | 触发时机 |
 |---|---|
@@ -39,7 +39,7 @@ Webhook 是把「机器人收到的事件」用 HTTP POST 推到外部服务的�
 | `member_join` | 群聊里机器人或他人加入 |
 | `member_leave` | 群聊里成员离开 |
 
-不勾任何事件时默认按 `[message]` 处理（参考 `normalizeWebhookEvents`）。
+不勾任何事件时默认按 `[message]` 处理。
 
 ## 请求体字段
 `event = message` 时主要字段：

@@ -45,7 +45,7 @@ last_verified: v1.7.90
 ## 更新失败怎么办
 - 多数因为新镜像拉取失败（网络、镜像源），先看 [[appstore.cannot-install.faq]] 的网络部分
 - 容器起不来：服务器 `docker logs` 看日志
-- 状态卡在「更新中」：到 `docker/appstore/config/{appId}/config.yml` 检查状态字段
+- 状态卡在「更新中」：到 `APPSTORE_ROOT/config/{appId}/config.yml`（容器内默认 `/data/appstore`）检查状态字段
 - 必要时卸载重装
 
 ## 更新前建议

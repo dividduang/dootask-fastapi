@@ -591,32 +591,6 @@ features:
       - system-setting.entry.menu-map
       - system-setting.menu-map
 
-  - id: license
-    name: License Key
-    scope: super-admin
-    batch: B4
-    priority: P1
-    chunk_count_est: 4
-    owner: ~
-    status: drafted
-    chunks:
-      - license.concept
-      - license.expire.faq
-      - license.howto
-      - license.online.howto
-
-  - id: system-update
-    name: 系统更新
-    scope: admin
-    batch: B4
-    priority: P1
-    chunk_count_est: 2
-    owner: ~
-    status: drafted
-    chunks:
-      - system-update.online-update.howto
-      - system-update.unsupported.faq
-
   - id: ldap
     name: LDAP 集成
     scope: admin
@@ -811,7 +785,6 @@ features:
       - menu-navigation.favorite.menu-map
       - menu-navigation.files.menu-map
       - menu-navigation.language.menu-map
-      - menu-navigation.license.menu-map
       - menu-navigation.logout.menu-map
       - menu-navigation.messages.menu-map
       - menu-navigation.my-projects.menu-map
@@ -829,7 +802,6 @@ features:
       - menu-navigation.recent.menu-map
       - menu-navigation.search.menu-map
       - menu-navigation.system-setting.menu-map
-      - menu-navigation.system-update.menu-map
       - menu-navigation.team-mgmt.menu-map
       - menu-navigation.theme.menu-map
 
@@ -857,7 +829,6 @@ features:
       - common-faq.deploy-perf.faq
       - common-faq.deploy-ssl.faq
       - common-faq.deploy-storage.faq
-      - common-faq.deploy-update.faq
       - common-faq.language-cant-change.faq
       - common-faq.notify-desktop-fail.faq
       - common-faq.notify-email-fail.faq
@@ -895,7 +866,7 @@ features:
 #       + email-notice(6) + push-notice(6) + desktop-notify(4) + mobile-notify(4)
 #       + bot(8) = 94
 #   B4: user-account(15) + user-settings(12) + org-department(10) + role-permission(10)
-#       + favorite(6) + system-setting(10) + license(3) + ldap(4) + data-export(8)
+#       + favorite(6) + system-setting(10) + ldap(4) + data-export(8)
 #       + abuse-report(3) + compliance(3) + appstore(6) = 90
 #   B5: ai-assistant(48) + search(10) + web-client(3) + electron-client(12)
 #       + mobile-client(10) = 83

@@ -45,7 +45,7 @@ last_verified: v1.7.90
 
 **频次锁定**
 1. 等待 5-15 分钟
-2. 建议先用「忘记密码」重置确认密码正确 → [[common-faq.account-forget-password.faq]]
+2. 密码不确定就联系管理员重置 → [[common-faq.account-forget-password.faq]]
 3. 用正确密码登录
 
 **管理员禁用**
@@ -56,7 +56,7 @@ last_verified: v1.7.90
 - 域账号可能是 LDAP 服务器侧锁了，找公司 IT 解锁
 
 **联系不到管理员**
-- 超级管理员（首位注册用户）可登服务器走 artisan 改库
+- 没有命令行解锁工具，需由运维直接处理
 - 普通用户没有兜底，只能等管理员
 
 ## 不支持

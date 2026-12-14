@@ -45,7 +45,7 @@ last_verified: v1.8.89
 - 群聊 / 私聊里长按消息 →「设为待办」
 - 群聊菜单 →「指派待办」
 
-后端校验点：`WebSocketDialogMsg::setTodoRemind` 与 `DialogController::msg__todo_indicate` 两处都会读 `todo_set_permission`，关闭时校验 `checkTodoOwnerPermission`。
+后端在设置待办提醒和指派待办时都会读 `todo_set_permission`，关闭时只允许任务负责人操作。
 
 ## 操作步骤
 1. 进入「系统设置」→「消息设置」

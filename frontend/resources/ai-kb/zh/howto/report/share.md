@@ -42,7 +42,7 @@ last_verified: v1.7.90
 - 接收方点击链接 → 跳转 `single/report/detail/<code>` 独立页
 
 ## 链接如何生成
-后端调 `ReportLink::generateLink(rid, userid)`：
+后端生成分享链接：
 - 已有对应 (rid, userid) 链接则复用
 - 否则生成 `code = base64(rid,userid,随机串)`
 - 链接以 `single/report/detail/<code>` 的形式访问

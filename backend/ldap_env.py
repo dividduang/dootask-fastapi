@@ -1,6 +1,6 @@
 """Bootstrap the LDAP group (thirdAccessSetting) from the deployment .env file.
 
-The historical PHP deployment configured the directory in .env with the
+The deployment .env file configures the directory with the
 variables LDAP_SERVER, LDAP_Bind_DN, LDAP_Bind_DN_PASSWORD and LDAP_Base_DN.
 The FastAPI backend keeps the same configuration in the settings table, so the
 file is translated once at startup instead of being typed into the admin page.
@@ -26,7 +26,7 @@ DEFAULT_LOGIN_ATTRIBUTE = "mail"
 
 
 def parse_env_file(path):
-    """Parse a PHP-style .env file into strings (lists stay lists)."""
+    """Parse the deployment .env file into strings (lists stay lists)."""
     values = {}
     for raw in Path(path).read_text(encoding="utf-8-sig").splitlines():
         line = raw.strip()

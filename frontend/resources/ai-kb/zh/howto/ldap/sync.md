@@ -22,8 +22,8 @@ negative:
   - DooTask 不主动批量拉取 LDAP 用户，所有同步都是登录 / 注册时按需触发
   - 不支持把 LDAP 的组织架构（OU）一键导入到 DooTask 部门表
   - 反向同步只在「ldap_sync_local=open」时生效
-  - 本地用户改密码后不会自动同步密码到 LDAP（密码字段写入仅在用户首次反向同步时）
-last_verified: v1.7.90
+  - 本地用户改密码时后端会尝试把新密码写回目录：LDAP 开启且目录里有该邮箱对应的条目时才生效
+last_verified: v1.9.66
 ---
 
 # 同步 LDAP 用户
@@ -39,31 +39,28 @@ DooTask 的 LDAP 同步是**被动 + 按需**两种：
 ## LDAP → DooTask（自动）
 触发：用户在 DooTask 登录页输入域账号 + 密码。
 
-流程（`LdapUser::userLogin`）：
+流程（后端 `ldap_login`）：
 
-1. 用管理员 Bind 在 Base DN 下搜索 `loginAttr=用户输入用户名`
-2. 找不到 → 登录失败
-3. 找到 → 用「entry 的 DN + 用户输入的密码」二次 Bind
-4. 二次 Bind 成功 → 从 entry 抽取邮箱（按 `mail` → `cn` → `uid` → `userPrincipalName` 顺序）
-5. 邮箱为空 → 抛 `ApiException('LDAP 用户缺少邮箱属性，请联系管理员配置')`
-6. 邮箱存在 → 本地按 email 查 user：
-   - 不存在 → `User::reg(email, 随机密码)` 自动注册
-   - 存在但不是 LDAP 用户 → 在本地账号上打 `ldap` identity，与 LDAP 合并
-7. 同步 LDAP entry 的 `displayName` 到 `user.nickname`
-8. 同步 LDAP entry 的 `jpegPhoto` 到 `uploads/user/ldap/{userid}.jpeg`
+1. 用管理员 Bind 在 Base DN 下搜索 `(&(objectClass=person)(登录属性=用户输入))`
+2. 找不到，或用「entry 的 DN + 用户输入的密码」二次 Bind 失败 → 报「帐号或密码错误」
+3. 二次 Bind 成功 → 从 entry 抽取邮箱（按 `mail` → `cn` → `uid` → `userPrincipalName` 顺序）
+4. 新建本地账号时邮箱为空 → 报「LDAP 用户缺少邮箱属性，请联系管理员配置」
+5. 本地按邮箱查 user：
+   - 不存在 → 自动注册并打上 `ldap` 身份
+   - 存在但没有 `ldap` 身份 → 报「LDAP 邮箱与本地帐号冲突，请联系管理员」
+6. 同步 `displayName`（没有则 `uid`）到昵称；`jpegPhoto` 存在且能解码时存为头像（存储目录的 `uploads/user/ldap/{userid}.jpeg`）
 
 ## DooTask → LDAP（反向）
-触发：本地用户登录或注册时，且 `ldap_sync_local=open`。
+触发：本地用户登录时，且 `ldap_sync_local=open`。
 
-流程（`LdapUser::userSync`）：
+流程（后端 `ldap_sync_local`）：
 
 1. 跳过已是 LDAP 身份的用户
 2. 用本地 email 在 LDAP 找 entry，已存在则不重复写
-3. 不存在则在 LDAP 根据 Base DN 创建 entry，属性包含：
+3. 不存在则在 Base DN 下创建 `person` 条目，属性包含：
    - `cn / sn / uid / mail = email`
-   - `userPassword = 用户当前密码（仅本次有效，下次改密码不会自动同步）`
+   - `userPassword = 本次登录输入的密码`
    - `displayName = nickname`
-   - `jpegPhoto = 当前头像二进制（若存在）`
 4. 本地账号加上 `ldap` identity 表示已纳管
 
 ## 同步不到用户怎么办
@@ -76,4 +73,4 @@ DooTask 的 LDAP 同步是**被动 + 按需**两种：
 - 没有「同步所有 LDAP 用户到 DooTask」的批量按钮
 - 没有「同步部门 / OU」功能
 - 不同步成员关系、群组、角色
-- 不会自动执行删除 / 更新：`userDelete / userUpdate` 需要主程序业务流程主动调用
+- 不会定时执行删除 / 更新：只有主程序在删除用户、改资料、改密码时才主动写回目录

@@ -28,7 +28,7 @@ last_verified: v1.7.90
 DooTask 把权限拆成四个相对独立的层级，按操作场景分别判断。每次校验都看「当前用户在当前对象上的角色」，没有跨层级的全局通行证。
 
 ## 四个层级
-- **系统级**：超级管理员（id=1 的第一个注册用户）+ 系统管理员（identity 含 `admin`）。控制团队管理、LDAP、License、系统设置等。详见 [[role-permission.super-admin.concept]] 和 [[role-permission.admin.concept]]
+- **系统级**：超级管理员（id=1 的第一个注册用户）+ 系统管理员（identity 含 `admin`）。控制团队管理、LDAP、系统设置等。详见 [[role-permission.super-admin.concept]] 和 [[role-permission.admin.concept]]
 - **项目级**：项目负责人（`owner=1`） / 项目管理员（`owner=2`） / 项目成员（`owner=0`）。控制项目内的列、工作流、成员邀请、任务权限策略。详见 [[role-permission.project-role.concept]]
 - **任务级**：任务负责人（owner） / 任务协助人（assist） / 可见用户（visibility）。控制单个任务的修改权限与可见范围。详见 [[role-permission.task-role.concept]]
 - **部门级**：部门负责人（`owner_userid`） / 部门管理员（`user_department_owners` 表）。看「负责人视角」、管理部门成员。详见 [[role-permission.department-role.concept]]

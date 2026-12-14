@@ -26,5 +26,6 @@ with pymysql.connect(host=os.environ['DB_HOST'],port=13306,user=os.environ['DB_U
         result['outbox'] = c.fetchall()
         c.execute("SELECT userid,email,bot FROM users WHERE email LIKE '%%@bot.system' ORDER BY userid")
         result['system_bots'] = c.fetchall()
-(root / 'docs/evidence/qa-backend' / ('persistence-'+sys.argv[1]+'.json')).write_text(json.dumps(result,ensure_ascii=False,indent=2,default=str),encoding='utf-8')
+(root / '.runtime/qa-backend').mkdir(parents=True, exist_ok=True)
+(root / '.runtime/qa-backend' / ('persistence-'+sys.argv[1]+'.json')).write_text(json.dumps(result,ensure_ascii=False,indent=2,default=str),encoding='utf-8')
 print('Read-only persistence snapshot captured:',sys.argv[1])

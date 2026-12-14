@@ -16,7 +16,6 @@ prerequisites:
   - 当前账号必须是系统管理员（identity 含 admin）
 negative:
   - 普通成员菜单中没有该项
-  - 部分子项（License）仅超级管理员可改
   - 移动端通常不展示系统设置入口
 last_verified: v1.7.90
 ---
@@ -32,7 +31,7 @@ last_verified: v1.7.90
 ## 主要子菜单
 - 通用 / 邮件 / 会议 / AI 设置 / AI 机器人
 - 签到 / APP 推送 / 第三方接入（LDAP / OAuth）
-- 文件 / 任务优先级 / 列模板 / License
+- 文件 / 任务优先级 / 列模板
 
 ## 权限要求
 - `admin` 才能看到入口

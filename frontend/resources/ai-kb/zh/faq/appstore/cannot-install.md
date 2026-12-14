@@ -32,7 +32,7 @@ last_verified: v1.7.90
 2. 镜像源问题：境内服务器没配镜像加速器
 3. 磁盘不足：宿主机 `df -h` 看是否 100%
 4. 端口冲突：插件想用的端口被占
-5. 权限问题：`docker/appstore/` 目录不可写
+5. 权限问题：应用目录 `APPSTORE_ROOT`（容器内默认 `/data/appstore`）不可写
 6. AppStore 微服务异常：appstore 容器本身挂了
 7. 已有同名 / 旧版本容器残留没清干净
 
@@ -44,7 +44,7 @@ last_verified: v1.7.90
 3. **配镜像加速器**：境内服务器在 `/etc/docker/daemon.json` 加 `registry-mirrors`，重启 docker
 4. **看磁盘**：`df -h` 和 `docker system df`，必要时 `docker system prune -af` 清旧镜像
 5. **看端口**：插件 `docker-compose.yml` 中端口和 `netstat -tlnp` 对照
-6. **看权限**：`docker/appstore/` 目录应能被 docker 容器写入；按项目里 `dootask-fix-permission` 流程修
+6. **看权限**：应用目录 `APPSTORE_ROOT`（容器内默认 `/data/appstore`）应能被容器写入
 7. **手动清理**：`docker ps -a | grep <appId>` 找残留容器 → `docker rm -f` 删 → 再装
 8. **重启 AppStore**：`docker restart appstore`，再试
 

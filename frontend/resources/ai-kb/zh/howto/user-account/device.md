@@ -16,7 +16,7 @@ related_tools: []
 related_pages: []
 prerequisites: []
 negative:
-  - 设备列表上限由 UserDevice::$deviceLimit 控制，超过会按时间淘汰最旧设备
+  - 设备列表有数量上限，超过会按时间淘汰最旧设备
   - 同一浏览器清缓存/换浏览器/换无痕模式都算新设备
   - 在「设备」里把别的设备登出不会改你当前的登录状态；登出自己当前设备需用 [[user-account.logout.howto]]
   - 不支持「永久禁止某设备再登录」；登出后用账密重新登又会创建新设备记录
@@ -45,7 +45,7 @@ last_verified: v1.7.90
 ## 操作步骤：登出某设备
 1. 进设备列表
 2. 找到要登出的设备，点「登出」
-3. 系统调用 `device/logout?id=xxx`，删除对应 UserDevice 记录
+3. 系统调用 `users/device/logout`，删除对应设备记录
 4. 该设备下次请求会返回 401，被迫回登录页
 
 ## 操作步骤：改设备名
@@ -55,4 +55,4 @@ last_verified: v1.7.90
 
 ## 不支持
 - 不支持「同设备多账号同时登录」（每个浏览器/客户端只能有一份 token）
-- 不支持「按 IP 段限制设备登录」；这是 license/license-server 才有的能力
+- 不支持「按 IP 段限制设备登录」

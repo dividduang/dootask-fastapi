@@ -1,16 +1,16 @@
 # LDAP 配置由 .env 自动引导
 
 ## 目标
-部署目录（AD/LDAP）参数原本只在「第三方接入」页面手工填写，页面与仓库 `.env`（历史 PHP 变量名）两处容易漂移。本次把 `.env` 接成后端启动时的配置来源：进程启动即把文件翻译成 `settings` 表 `thirdAccessSetting` 分组，页面不再是必填项。
+部署目录（AD/LDAP）参数原本只在「第三方接入」页面手工填写，页面与仓库 `.env`（既有变量名）两处容易漂移。本次把 `.env` 接成后端启动时的配置来源：进程启动即把文件翻译成 `settings` 表 `thirdAccessSetting` 分组，页面不再是必填项。
 
 ## 实现
 - 新增 `backend/ldap_env.py`：
-  - `parse_env_file` 解析 PHP 风格 `.env`（`KEY = 'value'`、`KEY="value"`、JSON 数组、注释行）；
+  - `parse_env_file` 解析既有 `.env` 格式（`KEY = 'value'`、`KEY="value"`、JSON 数组、注释行）；
   - `domain_root` 把多个 Base DN 归一为公共域根（`DC=example,DC=com`），因为 `.env` 列出的两个容器并不覆盖目录里的全部用户；
   - `build_config` 映射为 `ldap_open`/`ldap_host`/`ldap_port`/`ldap_user_dn`/`ldap_password`/`ldap_base_dn`/`ldap_login_attr`；
   - `sync` 在 lifespan 内写库，值相同则不写（重启幂等）。
 - `backend/config.py` 增加 `env_file`（默认仓库根 `.env`，可用 `DOOTASK_ENV_FILE` 覆盖）；`backend/main.py` 在 `db.configure` 之后调用 `ldap_env.sync`。
-- 新增 `backend/tests_ldap_env`（6 项单元测试）：PHP 风格解析、域根归一、字段映射、单 Base DN 与 `ldaps://` 默认端口、凭据不全不产出配置、登录属性白名单。
+- 新增 `backend/tests_ldap_env`（6 项单元测试）：既有 `.env` 解析、域根归一、字段映射、单 Base DN 与 `ldaps://` 默认端口、凭据不全不产出配置、登录属性白名单。
 
 ## 规则与边界
 - 只覆盖文件里给出的字段；`ldap_sync_local` 等页面已保存的值保持不变。

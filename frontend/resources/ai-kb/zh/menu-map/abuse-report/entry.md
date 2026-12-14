@@ -31,7 +31,7 @@ last_verified: v1.7.90
 ## 权限要求
 卡片在 `pages/manage/application.vue` 中声明为 `{type: 'admin', value: 'complaint', show: this.userIsAdmin}`。
 - 必须是系统管理员（identity 含 `admin`）
-- 后端 `api/complaint/lists` 和 `api/complaint/action` 也会用 `User::auth('admin')` 二次校验
+- 后端 `api/complaint/lists` 和 `api/complaint/action` 也会在服务端二次校验管理员身份
 - 超级管理员（id=1）自然有权限
 
 ## 找不到怎么办

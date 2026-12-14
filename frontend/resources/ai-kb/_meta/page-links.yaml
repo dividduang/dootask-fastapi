@@ -92,11 +92,6 @@ links:
     aliases: [登录设备, 设备管理, 在线设备]
     description: 登录设备管理
 
-  setting_version:
-    title: 更新日志
-    aliases: [更新日志, 版本, 版本信息, 关于]
-    description: 版本更新日志
-
   setting_delete:
     title: 注销账号
     aliases: [注销, 注销账号, 删除账号]

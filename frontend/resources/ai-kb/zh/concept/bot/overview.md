@@ -31,7 +31,7 @@ DooTask 的机器人（bot / robot）是一种特殊用户账号（数据库 `us
 DooTask 把机器人分三类，能力依次递增：
 
 - **内置系统机器人**（system bot）：邮箱以 `@bot.system` 结尾，由系统创建并维护，如「任务提醒」「审批」「签到打卡」「AI 助手」「会议通知」。普通用户不能新建或删除，仅管理员可改设置。详见 [[bot.system-list.concept]]。
-- **用户自建机器人**（UserBot）：任何登录用户都可在「应用 → 我的机器人」里创建，用于把外部系统消息推进 DooTask，或拿到 token 后由外部代码代发消息。详见 [[bot.create.howto]]。
+- **用户自建机器人**（`user_bots` 表）：任何登录用户都可在「应用 → 我的机器人」里创建，用于把外部系统消息推进 DooTask，或拿到 token 后由外部代码代发消息。详见 [[bot.create.howto]]。
 - **Webhook 接入**：自建机器人配置 `webhook_url` 后，收到的群消息 / @触发 / 成员变更等事件会被 POST 到该地址，外部服务可据此回复。详见 [[bot.webhook.concept]]。
 
 ## 关键属性

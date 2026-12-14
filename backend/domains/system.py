@@ -288,31 +288,6 @@ def version(c,ctx,data,settings):
     return success(result) if 'version' in ctx.headers else result
 
 
-def get_updatelog(c,ctx,data,settings):
-    path=__import__('pathlib').Path(__file__).with_name('accounts_upstream_changelog.txt'); result=[]
-    if path.is_file():
-        sections=re.split(r'## \[(.*?)\]',path.read_text(encoding='utf-8'))
-        result=[(sections[i],sections[i+1]) for i in range(1,len(sections)-1,2)][:min(100,max(10,integer(data.get('take'),50)))]
-    return success({'logVersion':result[0][0] if result else '', 'updateLog':'\n'.join('## '+title+body for title,body in result)})
-
-
-def update_check(c,ctx,data,settings):
-    actor(c,ctx,True)
-    return success({'supported':False,'reason':'disabled','branch':'','current_version':settings.version,'latest_version':'','behind':0,'has_update':False,'has_local_changes':False,'has_db_changes':False,'changelog':'','checked_at':int(utcnow().timestamp())})
-
-
-def update_start(c,ctx,data,settings):
-    a=actor(c,ctx,True)
-    from ..security import password_verify
-    if not password_verify(text(data,'password'),a.credential['password_hash']): raise ApiError('密码错误')
-    raise ApiError('当前 FastAPI 部署不支持在线自更新；禁止使用旧 PHP 更新器覆盖新后端')
-
-
-def update_status(c,ctx,data,settings):
-    actor(c,ctx,True)
-    return success({'status':'idle','log':'','offset':0})
-
-
 def prefetch(c,ctx,data,settings):
     ua=ctx.user_agent.lower(); main='maintaskwindow' in ua; app='kuaifan_eeui' in ua; result=[]
     if main or app:
@@ -338,7 +313,7 @@ def prefetch(c,ctx,data,settings):
     return [url(ctx,x.strip().replace('{version}',settings.version)) for x in result if x.strip()]
 
 
-ROUTES={'system/setting':setting,'system/setting/email':setting_email,'system/setting/meeting':setting_meeting,'system/setting/ai':historical_ai,'system/setting/aibot':setting_aibot,'system/setting/aibot_models':historical_ai,'system/setting/aibot_defmodels':historical_ai,'system/setting/checkin':setting_checkin,'system/setting/apppush':setting_apppush,'system/setting/thirdaccess':setting_thirdaccess,'system/setting/file':setting_file,'system/demo':demo,'system/priority':priority,'system/microapp_menu':microapp_menu,'system/column/template':column_template,'system/get/info':get_info,'system/get/ip':get_ip,'system/get/cnip':get_cnip,'system/get/updatelog':get_updatelog,'system/email/check':email_check,'system/version':version,'system/update/check':update_check,'system/update/start':update_start,'system/update/status':update_status,'system/prefetch':prefetch}
+ROUTES={'system/setting':setting,'system/setting/email':setting_email,'system/setting/meeting':setting_meeting,'system/setting/ai':historical_ai,'system/setting/aibot':setting_aibot,'system/setting/aibot_models':historical_ai,'system/setting/aibot_defmodels':historical_ai,'system/setting/checkin':setting_checkin,'system/setting/apppush':setting_apppush,'system/setting/thirdaccess':setting_thirdaccess,'system/setting/file':setting_file,'system/demo':demo,'system/priority':priority,'system/microapp_menu':microapp_menu,'system/column/template':column_template,'system/get/info':get_info,'system/get/ip':get_ip,'system/get/cnip':get_cnip,'system/email/check':email_check,'system/version':version,'system/prefetch':prefetch}
 
 from .account_system_files import ROUTES as FILE_ROUTES
 ROUTES.update(FILE_ROUTES)

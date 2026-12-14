@@ -39,7 +39,7 @@ last_verified: v1.7.90
 **前端缓存旧菜单**：F5 强刷、桌面端 / 移动端杀进程重开。
 
 **版本不兼容**
-AppStore 提示「需要主程序 vX.Y.Z+」时升级主程序（[[common-faq.deploy-update.faq]]）或回退插件版本。
+AppStore 提示「需要主程序 vX.Y.Z+」时说明服务端版本低于插件要求：回退插件版本，或由运维按部署文档升级服务端。
 
 **浏览器拦截 iframe**
 微应用多用 iframe，广告拦截扩展可能阻止：试无痕。HTTPS 部署时插件必须用 https。
@@ -52,7 +52,7 @@ AppStore 提示「需要主程序 vX.Y.Z+」时升级主程序（[[common-faq.de
 
 ## 不要做
 - 不要 `rm -rf` 插件目录，AppStore 状态会错乱
-- 不要直接改 `docker/appstore/apps/<name>/` 下的 docker-compose（升级会被覆盖）
+- 不要直接改 `APPSTORE_ROOT/apps/<name>/` 下的 docker-compose（升级会被覆盖）
 
 ## 相关
 - AppStore 装不上：[[appstore.cannot-install.faq]]

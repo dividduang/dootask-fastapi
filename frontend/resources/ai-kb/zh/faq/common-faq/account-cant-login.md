@@ -18,7 +18,7 @@ related_pages: []
 prerequisites: []
 negative:
   - 没有「跳过登录」入口，所有功能必须登录后使用
-  - 重置密码必须能收到邮件，否则只能找管理员
+  - 没有自助重置密码，忘记密码只能找管理员
   - 普通用户没有账号注册自助开关，注册策略由管理员控制
 last_verified: v1.7.90
 ---
@@ -32,7 +32,7 @@ last_verified: v1.7.90
 
 **账号 / 密码错（最常见）**
 - 确认大小写、空格、Caps Lock
-- 试用密码重置：[[common-faq.account-forget-password.faq]]
+- 忘记密码：[[common-faq.account-forget-password.faq]]
 
 **账号不存在**
 - 邮箱拼错（多数情况）
@@ -60,7 +60,7 @@ last_verified: v1.7.90
 ## 没法自助时找谁
 - 普通账号：系统管理员（公司 IT / 首位注册用户）
 - 域账号：公司 IT 重置域密码
-- 超级管理员忘密码：登服务器跑 `./cmd artisan` 重置
+- 管理员自己忘密码：没有现成重置命令，需由运维直接处理
 
 ## 相关
 - 忘记密码：[[common-faq.account-forget-password.faq]]

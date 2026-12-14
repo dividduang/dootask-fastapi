@@ -1,5 +1,5 @@
 -- New empty MariaDB 10.7 database only. No users, legacy data or app-install state.
--- Source mapping: docs/evidence/implementation/schema-migrations.json and schema-models.json.
+-- Source mapping: backend/schema_metadata.json.
 -- Apply schema_seed.sql once after this file. Security extensions are separately owned.
 SET NAMES utf8mb4 COLLATE utf8mb4_unicode_ci;
 

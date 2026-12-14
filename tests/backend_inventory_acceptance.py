@@ -28,5 +28,6 @@ if not (settings.appstore_root / 'config').exists():
     assert data['data'] == [], 'Absent installation registry must report no installed packages'
 result = {'authenticated_status':200,'anonymous_status':401,'registry_exists':(settings.appstore_root/'config').exists(),
           'installed_count':len(data['data']),'result':'PASS','scope':'Actual local installation inventory, not external installer/hooks'}
-(root/'docs/evidence/qa-backend/local-app-inventory.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
+(root/'.runtime/qa-backend').mkdir(parents=True, exist_ok=True)
+(root/'.runtime/qa-backend/local-app-inventory.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
 print('Real authenticated local app inventory checks passed')

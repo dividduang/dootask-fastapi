@@ -33,7 +33,7 @@ last_verified: v1.7.90
 - 注销账号确认（type=3）
 
 ## 操作步骤
-1. 注册/登录后系统调用 `UserEmailVerification::userEmailSend` 给你邮箱发一封验证邮件
+1. 注册/登录后系统给你邮箱发一封验证邮件
 2. 打开邮件，点击「验证邮箱」链接
 3. 链接会带 `code` 参数，跳到验证页自动调 `api/users/email/verification?code=xxx`
 4. 成功提示「绑定邮箱成功」，可返回登录页正常登录

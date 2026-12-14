@@ -361,11 +361,9 @@ if __name__ == '__main__':
     parser.add_argument('--only',default='reports,files,organization,project_states,handoff_relations,complaints_search,navigation_delta')
     parser.add_argument('--admin-token',default=str(ROOT/'.runtime/protocol-admin-token'))
     args=parser.parse_args(); p.ARGS=args; p.TLS=None
-    p.OUT=ROOT/'docs/evidence/qa-business'; p.RUN=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+    p.OUT=ROOT/'.runtime/qa-business'; p.RUN=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
     ADMIN=Path(args.admin_token).read_text(encoding='utf-8-sig').strip(); p.SECRETS.append(ADMIN)
     sources=list((ROOT/'backend/domains').glob('*.py'))+[ROOT/'backend/main.py',Path(__file__),ROOT/'tests/protocol_acceptance.py']
-    original=ROOT.parent/'dootask/app/Http/Controllers/Api'
-    sources += [original/(n+'Controller.php') for n in ('Project','ProjectTaskHandoff','Users','Report','File','Complaint','Dashboard','Search')]
     p.event('provenance',command=sys.argv,python=sys.version,source_hashes={str(f):hashlib.sha256(f.read_bytes()).hexdigest() for f in sources},constraints='HTTP business writes only; SQL read-only isolated 13306; no browser, no external mocks')
     start=time.monotonic()
     for name in args.only.split(','):

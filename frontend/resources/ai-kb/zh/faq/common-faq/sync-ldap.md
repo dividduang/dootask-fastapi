@@ -56,7 +56,7 @@ DooTask 的 LDAP 集成是**按需拉取**模式，不是定时全量：
 没有自带按钮。可选：
 - 等用户自然登录
 - 写脚本调用 LDAP + DooTask API 批量预创建
-- 重启 Swoole 容器并不会触发同步，重启没用
+- 重启后端容器并不会触发同步，重启没用
 
 ## 相关
 - LDAP 排错：[[ldap.troubleshoot.faq]]

@@ -45,8 +45,7 @@ last_verified: v1.9.18
 默认进入「基础设置」tab。每个 tab 底部只有一组「提交 / 重置」；一个 tab 涉及多类配置时，提交会依次调用对应接口并统一反馈结果。
 
 ## 同级菜单（不在这 6 个 tab 内）
-左侧子菜单的其他独立项见 [[system-setting.entry.menu-map]]，包括邮件、会议、AI 设置、AI 机器人、签到、APP 推送、第三方接入、License 等。
+左侧子菜单的其他独立项见 [[system-setting.entry.menu-map]]，包括邮件、会议、AI 设置、AI 机器人、签到、APP 推送、第三方接入等。
 
 ## 权限要求
 - 需要 `admin` 身份才能打开整页
-- License 子项仅超级管理员可改

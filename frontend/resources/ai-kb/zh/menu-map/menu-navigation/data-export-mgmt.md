@@ -37,7 +37,7 @@ last_verified: v1.7.90
 
 ## 权限要求
 - `admin` 才能看到
-- 后端各 API 用 `User::auth('admin')` 二次校验
+- 后端各 API 会在服务端二次校验管理员身份
 
 ## 导出后去哪取
 - 通过 `system-msg` 系统机器人发送到管理员私聊会话

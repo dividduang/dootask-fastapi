@@ -25,7 +25,7 @@ last_verified: v1.7.90
 # 系统管理员（admin identity）
 
 ## 定义
-系统管理员是 `users.identity` 字段数组中包含字符串 `'admin'` 的用户。后端通过 `User::auth('admin')` 和 `$user->isAdmin()` 判断，前端通过 `store.state.userIsAdmin` 判断。允许同时存在多个系统管理员。
+系统管理员是 `users.identity` 字段数组中包含字符串 `'admin'` 的用户。后端按 `identity` 是否包含 `admin` 判断，前端通过 `store.state.userIsAdmin` 判断。允许同时存在多个系统管理员。
 
 ## 关键属性
 - **identity 字段是字符串数组**：可能值包括 `admin` / `temp`（临时账号） / `disable`（已离职） / `ldap`（LDAP 用户）等
@@ -40,7 +40,7 @@ last_verified: v1.7.90
 - 创建用户（`POST api/users/createuser`）、批量导入
 
 ## 不包括
-- 不能修改超级管理员的资料（被 `checkSystem(1)` 拦截）
+- 不能修改超级管理员的资料（后端会拒绝）
 - 不能直接看任意项目内的任务（仍需是项目成员或被任务可见用户名单包含）
 - 不能解散别人是群主的群（除非是超管兜底）
 

@@ -34,8 +34,8 @@ _PRIVATE_SUFFIXES = frozenset({
 _VUE_ROUTES = re.compile(
     r"(?:/|/(?:main|pro|token|login|preload)|/meeting(?:/[^/]+(?:/[^/]+)?)?"
     r"|/manage(?:/(?:dashboard|calendar|application|messenger(?:/[^/]+)?"
-    r"|setting(?:/(?:personal|checkin|language|theme|keyboard|license|password|email"
-    r"|system|device|system-update|version|delete))?"
+    r"|setting(?:/(?:personal|checkin|language|theme|keyboard|password|email"
+    r"|system|device|delete))?"
     r"|project/(?:invite(?:/[^/]+)?|[^/]+)|file(?:/[^/]+(?:/[^/]+)?)?))?"
     r"|/single/(?:file/(?:msg/[^/]+|task/[^/]+|[^/]+)"
     r"|task/(?:content/[^/]+|[^/]+)|dialog/[^/]+|apps/[^/]+|valid/email"

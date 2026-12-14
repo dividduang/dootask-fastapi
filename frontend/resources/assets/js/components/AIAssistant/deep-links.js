@@ -21,7 +21,7 @@ const LINKS = {
     application:  { route: { name: 'manage-application' } },
     project_list: { route: { name: 'manage-project' } },
 
-    // 设置（11 个 manage-setting-* 独立路由）
+    // 设置（10 个 manage-setting-* 独立路由）
     setting_personal: { route: { name: 'manage-setting-personal' } },
     setting_checkin:  { route: { name: 'manage-setting-checkin' } },
     setting_language: { route: { name: 'manage-setting-language' } },
@@ -31,7 +31,6 @@ const LINKS = {
     setting_email:    { route: { name: 'manage-setting-email' } },
     setting_system:   { route: { name: 'manage-setting-system', query: { tab: 'general' } } },
     setting_device:   { route: { name: 'manage-setting-device' } },
-    setting_version:  { route: { name: 'manage-setting-version' } },
     setting_delete:   { route: { name: 'manage-setting-delete' } },
 
     // 系统设置内的二级 Tab（system.vue 据 query.tab 切换）

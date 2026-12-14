@@ -15,7 +15,7 @@ class LdapEnvContract(unittest.TestCase):
         self.addCleanup(lambda: Path(handle.name).unlink(missing_ok=True))
         return Path(handle.name)
 
-    def test_parse_php_style_file(self):
+    def test_parse_deployment_env_file(self):
         path = self.write_env(
             "# directory access\n"
             "LDAP_SERVER = 'dc.example.test'\n"

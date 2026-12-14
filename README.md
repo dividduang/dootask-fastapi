@@ -2,9 +2,9 @@
 
 修改日期：2026-10-12。独立系统：全新数据库、全新账号，不导入任何外部系统的账号、口令或 Token；不依赖任何第三方在线服务、商业席位或设备授权。保留适用 AGPL、版权、第三方 notice 与对应源码义务。
 
-**已完成真实隔离运行、核心回归及生产前端构建交付；不是全量业务验收通过。** 实际执行记录见 `docs/2026101219-后端真实运行与回归验收-feat.md` 与 `docs/evidence/qa-backend/`；前端 `public` 由真实 Vite 构建产出。逐条业务/外部依赖未覆盖仍明确为NOT_RUN/BLOCKED，匿名入口拒绝不等于业务成功。
+**已完成真实隔离运行、核心回归及生产前端构建交付；不是全量业务验收通过。** 前端 `public` 由真实 Vite 构建产出。逐条业务/外部依赖未覆盖仍明确为NOT_RUN/BLOCKED，匿名入口拒绝不等于业务成功。
 
-**部署安全门禁：仅允许loopback/受控隔离环境、可信合成内容验收；不可信多人内网及公网部署NO_GO，不是production ready。** 1223独立复核确认实际可达的Mermaid/TinyMCE及原始HTML信任边界仍未关闭；升级静态制品、第三方LTS许可与必要净化均需要额外授权和真实跨用户回归。见 `docs/2026101223-前端运行依赖风险复核-feat.md`，不可拿基本业务通过或npm聚合数量替代安全决定。
+**部署安全门禁：仅允许loopback/受控隔离环境、可信合成内容验收；不可信多人内网及公网部署NO_GO，不是production ready。** 实际可达的Mermaid/TinyMCE及原始HTML信任边界仍未关闭；升级静态制品、第三方LTS许可与必要净化均需要额外授权和真实跨用户回归。不可拿基本业务通过或npm聚合数量替代安全决定。
 
 ## 源码范围
 
@@ -16,7 +16,7 @@ Linux Docker Compose 部署入口见 [deploy/README.md](deploy/README.md)。包�
 
 ## 独立 QA 启动
 
-本机 Windows CPython 3.12 `.venv` 的37个锁定runtime包已用于真实运行；安装来源与官方PyPI hash见 `docs/evidence/integration/`。本批未新增Python依赖。不要重复创建已有venv或对已初始化的库执行init-db。
+本机 Windows CPython 3.12 `.venv` 的37个锁定runtime包已用于真实运行；本批未新增Python依赖。不要重复创建已有venv或对已初始化的库执行init-db。
 
 新检出环境：
 
@@ -26,7 +26,7 @@ py -3.12 -m venv .venv
 .\run.ps1 secrets
 ```
 
-锁为 Windows amd64 / CPython 3.12；PGPy sdist 的隔离构建工具链不在 runtime lock 内。`.runtime/runtime.env`、`redis.conf` 为既有本机私密配置，不提交。新机器须按 `docs/evidence/acquisition/runtime-plan.json` 创建随机密码与相匹配 Redis 配置；不可用空密码替代。`secrets` 拒绝覆盖已有 `.runtime/backend.env`。
+锁为 Windows amd64 / CPython 3.12；PGPy sdist 的隔离构建工具链不在 runtime lock 内。`.runtime/runtime.env`、`redis.conf` 为既有本机私密配置，不提交。新机器须创建随机密码与相匹配 Redis 配置；不可用空密码替代。`secrets` 拒绝覆盖已有 `.runtime/backend.env`。
 
 在 `dootask-fastapi` 根目录执行。此主机WSL在没有前台Linux进程时会退出，即使Docker/systemd仍有服务；先在一个独立终端保持 `.\run.ps1 runtime-hold`，不要关闭它，再在第二个终端启动隔离服务：
 
@@ -113,7 +113,7 @@ $env:DOOTASK_PROJECT_TEST_TOKENS='["<admin token>","<member token>","<outsider t
 
 **fresh顺序约束：** `backend.tests_independent`必须在init-db后、任何注册前执行，并设置 `DOOTASK_TEST_INDEPENDENT=1`；设置 `DOOTASK_TEST_BASE_URL=http://127.0.0.1:18080`可通过真实HTTP并发注册，`DOOTASK_TEST_ACCOUNTS_FILE`只能指向私密忽略目录。它会保留两个新账号并重置普通成员测试密码，当前版本把随机合成凭据仅存指定私密文件；不能在当前非空库重跑或清空未知库来迁就它。之后再运行上面的共享/域/真实DB检查。可重放入口为 `python -m tests.backend_core_acceptance [--readback]`、`python -m tests.backend_persistence_snapshot <label>`（当前合成fixture IDs）、`python -m tests.backend_inventory_acceptance`、`python -m tests.ws_crash_acceptance`；均使用本机私密合成账号状态与隔离库，crash场景只创建并终止专用18081进程。
 
-仍未验证/缺真实服务：SMTP与邮件验证、Manticore/embedding历史权限索引、AI/SSE成功流、外部appstore安装器/hooks、Office/nginx/预览、LibreOffice、Agora/推送/人脸等。LDAP 登录已对真实 AD 实测通过：服务账号 bind、用户检索命中、错误口令被拒、正确口令登录并建 `identity=ldap` 账号、浏览器登录页进入仪表盘；反向同步（`ldap_sync_local`）、AD 组/部门映射、改密回写 AD 与 LDAPS 证书路径仍未验证。Manticore无本地镜像/程序，官方Docker Hub实际拉取超时；不是缺用户密码。`/appstore/api/v1/internal/installed`现由独立后端认证后读取真实本地安装registry与package菜单，空新环境诚实返回零安装，浏览器不再因该入口404报错；不伪造外部商店、安装或hook成功。APP_KEY未配置的onboard/offboard outbox仍保留失败并退避，不是商业授权门禁。核心push/message/ZIP通知均已真实消费，观察窗口没有未注册kind重试。完整边界见1219及前端/协议验收报告。
+仍未验证/缺真实服务：SMTP与邮件验证、Manticore/embedding历史权限索引、AI/SSE成功流、外部appstore安装器/hooks、Office/nginx/预览、LibreOffice、Agora/推送/人脸等。LDAP 登录已对真实 AD 实测通过：服务账号 bind、用户检索命中、错误口令被拒、正确口令登录并建 `identity=ldap` 账号、浏览器登录页进入仪表盘；反向同步（`ldap_sync_local`）、AD 组/部门映射、改密回写 AD 与 LDAPS 证书路径仍未验证。Manticore无本地镜像/程序，官方Docker Hub实际拉取超时；不是缺用户密码。`/appstore/api/v1/internal/installed`现由独立后端认证后读取真实本地安装registry与package菜单，空新环境诚实返回零安装，浏览器不再因该入口404报错；不伪造外部商店、安装或hook成功。APP_KEY未配置的onboard/offboard outbox仍保留失败并退避，不是商业授权门禁。核心push/message/ZIP通知均已真实消费，观察窗口没有未注册kind重试。
 
 ## 安全与可靠性边界
 

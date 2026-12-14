@@ -39,7 +39,7 @@ last_verified: v1.7.90
 
 ## 权限要求
 - 必须是系统管理员（identity 含 `admin`）
-- 后端 `App\Module\Apps::isInstalled('appstore')` 强制返回 true，但前端入口注册只在 `userIsAdmin = true` 时执行
+- 前端入口注册只在 `userIsAdmin = true` 时执行
 - 超级管理员（id=1）默认有权限
 
 ## 找不到怎么办

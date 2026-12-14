@@ -38,9 +38,9 @@ last_verified: v1.7.90
 
 - 当天还没有 `UserCheckinRecord`（已打卡的不推）
 - 过去 3 天内有过签到记录（排除新人 / 长期不打卡者）
-- 没有请假 / 外出的审批正在生效（依赖 approve 插件的 `ApproveProcInstHistory::userIsLeave`）
+- 没有请假 / 外出的审批正在生效（依赖 approve 插件里的请假状态）
 
 ## 关联设置
 - 「签到设置 → 功能开启」必须为「开启」
 - 「签到时间」第一段被视为上班时间，提醒以它为基准
-- 节假日识别由 `Extranet::isHoliday()` 查询，命中节假日全员不推
+- 节假日识别由内置接口查询，命中节假日全员不推

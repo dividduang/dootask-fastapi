@@ -30,7 +30,7 @@ last_verified: v1.7.90
 ## 原因
 DooTask 任务字段的实时同步走两条路径：
 
-- **WebSocket 推送**：后端在 `Task` 模型保存后通过 `Doo::userIdPush` 推 `task` 事件，前端 store 收到后更新本地缓存
+- **WebSocket 推送**：后端在任务保存后通过 WebSocket 推 `task` 事件，前端 store 收到后更新本地缓存
 - **进入页面拉一次**：进任务详情 / 项目页时主动拉一次最新数据
 
 如果出现「同事改了我看不到」，多数是 WebSocket 推送没到达：

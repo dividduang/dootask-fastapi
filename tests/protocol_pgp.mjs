@@ -66,7 +66,7 @@ try {
   evidence.error=error.stack;
   process.exitCode=1;
 } finally {
-  const out=path.join(root,'docs/evidence/qa-protocol');
+  const out=path.join(root,'.runtime/qa-protocol');
   await mkdir(out,{recursive:true});
   const destination=path.join(out,run+'-pgp.json');
   await writeFile(destination,JSON.stringify(redact(evidence),null,2),'utf8');
