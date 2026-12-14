@@ -1,14 +1,14 @@
 # DooTask 独立 FastAPI 系统
 
-修改日期：2026-10-12。源 `dootask` 只读；全新数据库、全新账号，不导入旧密码或 Token。不依赖 doo.so、原厂商业席位或设备授权，不伪造官方授权，不运行 PHP 业务或更新器。保留适用 AGPL、版权、第三方 notice 与对应源码义务。
+修改日期：2026-10-12。独立系统：全新数据库、全新账号，不导入任何外部系统的账号、口令或 Token；不依赖任何第三方在线服务、商业席位或设备授权。保留适用 AGPL、版权、第三方 notice 与对应源码义务。
 
-**已完成真实隔离运行、核心回归及生产前端构建交付；不是326业务全量验收通过。** 历史334业务保留326入口，8个厂商授权入口退役，222个框架/继承候选拒绝。实际执行记录见 `docs/2026101219-后端真实运行与回归验收-feat.md` 与 `docs/evidence/qa-backend/`；前端 `public` 已由真实Vite构建提升，不再使用旧制品。逐条业务/外部依赖未覆盖仍明确为NOT_RUN/BLOCKED，匿名入口拒绝不等于业务成功。
+**已完成真实隔离运行、核心回归及生产前端构建交付；不是全量业务验收通过。** 实际执行记录见 `docs/2026101219-后端真实运行与回归验收-feat.md` 与 `docs/evidence/qa-backend/`；前端 `public` 由真实 Vite 构建产出。逐条业务/外部依赖未覆盖仍明确为NOT_RUN/BLOCKED，匿名入口拒绝不等于业务成功。
 
 **部署安全门禁：仅允许loopback/受控隔离环境、可信合成内容验收；不可信多人内网及公网部署NO_GO，不是production ready。** 1223独立复核确认实际可达的Mermaid/TinyMCE及原始HTML信任边界仍未关闭；升级静态制品、第三方LTS许可与必要净化均需要额外授权和真实跨用户回归。见 `docs/2026101223-前端运行依赖风险复核-feat.md`，不可拿基本业务通过或npm聚合数量替代安全决定。
 
 ## 源码范围
 
-当前分支保留 Python/FastAPI 后端、Vue/JavaScript Web 前端、Electron 桌面端代码和 draw.io 网页资源。已移除未参与 Web 部署的 Android/iOS 原生工程（含 EEUI/Weex 的 C、C++、Java、Objective-C 源码），以及 draw.io 的 Java 服务端、Java 工具和 Ant/WAR 构建工作流；不再提供原生 App 或 draw.io Java/WAR 构建。旧 PHP 入口、Blade 模板和 Laravel 测试也已移除，页面使用 `backend/templates/*.html`；`frontend/cmd` 仅保留 Web/Electron 命令，不再提供旧 PHP 安装、升级和迁移操作。删除内容可从 Git 历史恢复。前端构建方式见 [frontend/README_PUBLISH.md](frontend/README_PUBLISH.md)，历史报告和上游知识库中的旧部署命令不适用于当前分支。
+仓库包含 Python/FastAPI 后端、Vue/JavaScript Web 前端、Electron 桌面端代码和 draw.io 网页资源。页面模板由 `backend/templates/*.html` 提供；`frontend/cmd` 提供 Web/Electron 构建与运行命令。仓库不包含移动端原生工程，也不包含 draw.io 的 Java 服务端与 Ant/WAR 构建工作流。前端构建方式见 [frontend/README_PUBLISH.md](frontend/README_PUBLISH.md)。
 
 ## Linux Docker 部署
 
@@ -52,13 +52,13 @@ py -3.12 -m venv .venv
 {"type":"reg","email":"qa-owner@example.test","password":"ChangeMe-Unique-Pass79!"}
 ```
 
-首次本地 human 通过数据库单例锁取得管理员身份；之后注册不提升权限。无需原厂 license。尊重注册开关/邀请/邮箱/LDAP策略：若开启邮箱验证，返回 `ret=0,data.code=email` 但合法账号、验证记录和 SMTP outbox 已提交，不签发会话；配置真实 SMTP、完成验证后再登录，不能将该响应当事务回滚或伪邮件成功。所有普通 ApiError 仍回滚。创建另外两个本地测试用户用于对象权限检查。不要公开未完成首管理员注册的端口。
+首次本地 human 通过数据库单例锁取得管理员身份；之后注册不提升权限。尊重注册开关/邀请/邮箱/LDAP策略：若开启邮箱验证，返回 `ret=0,data.code=email` 但合法账号、验证记录和 SMTP outbox 已提交，不签发会话；配置真实 SMTP、完成验证后再登录，不能将该响应当事务回滚或伪邮件成功。所有普通 ApiError 仍回滚。创建另外两个本地测试用户用于对象权限检查。不要公开未完成首管理员注册的端口。
 
 示例密码仅说明格式，部署时换为唯一随机密码；原注册邮箱长度最多32字符、密码UTF-8最多32字节的约束保留。当前隔离库已通过真实并发HTTP注册产生唯一首管理员，私密凭据仅留本机 `.runtime/qa-accounts.json`，不写入报告或Git；再次注册不会变成管理员。一次错误登录可触发验证码，自动化不能把随后的无验证码拒绝误报成改密失效。
 
 ### 目录接入配置（.env 引导）
 
-部署目录（AD/LDAP）配置沿用历史 PHP 变量名写在仓库根 `.env`（该文件被 `.gitignore` 忽略，不入库）：
+部署目录（AD/LDAP）配置写在仓库根 `.env`（该文件被 `.gitignore` 忽略，不入库）：
 
 ```
 LDAP_SERVER = 'dc.example.test'
@@ -121,12 +121,12 @@ $env:DOOTASK_PROJECT_TEST_TOKENS='["<admin token>","<member token>","<outsider t
 - 原JSON/form/multipart、5MiB blob分片、Response/空body/raw JSON、大小写/双下划线与 `assistant/match-elements` 保留；兼容原Axios实际 `OPTIONS, application/json` 媒体头并拒绝歧义多媒体类型。`dootask-token` header/query优先于Office body JWT；POST-only handoff使用真实HTTP method。
 - HTTP/login/WS/DAV 统一停用检查；Token 不来自 Cookie。短 webhook service token 无交互设备、最多一小时，不能建立 WS；撤销/改密/禁用继续有效。TLS、可信反向代理 IP 与日志脱敏仍由部署方配置。
 - WebSocket outbox完成、ASGI发送完成、客户端 receipt 为三个不同状态。成功 send 后记 `transport_sent_at`，不伪 ACK，不因原客户端丢 msgId 每15秒无限重投；发送失败保留未发记录重连补送，ACL撤销单独 discarded 不堵塞后续 tombstone。send 后落库前崩溃可能重复；send 完成不保证浏览器业务处理，重连原消费者刷新持久业务状态。没有 exactly-once 承诺。
-- 静态宿主最后注册，拒绝 PHP、dotfiles、配置/源码/秘密；`/health` 仅进程存活，不是数据库 readiness。`/api/*`、DAV、根 desktop publish 按源免 CSRF，其余 Index 写方法校验签名 Cookie/token。
+- 静态宿主最后注册，拒绝 `.php` 等脚本后缀、dotfiles、配置/源码/秘密；`/health` 仅进程存活，不是数据库 readiness。`/api/*`、DAV、根 desktop publish 按源免 CSRF，其余 Index 写方法校验签名 Cookie/token。
 
 ## 本地版本部署与回滚
 
-不使用原 PHP 在线升级器。每次交付保存 Git commit、依赖锁、前端构建 manifest/hash、DDL/迁移版本；在隔离新环境先完成回归。停写并等待 worker 当前事务，备份专用 MariaDB、storage、PGP_STORAGE_KEY 与配置；备份须加密限权并做恢复演练。部署新代码及其匹配前端制品，只有审核过的显式版本迁移可更新已有新系统库；当前只有 fresh-init，升级有 schema 变化时不得直接覆盖运行。切换反向代理前验证登录、对象权限、WS、下载及持久化。失败回切上一完整代码/制品并恢复与之匹配的数据库和 storage 快照；禁止跨版本混用 schema 或对用户旧库执行清库。
+不提供在线自动升级；版本切换按下面的回滚流程人工执行。每次交付保存 Git commit、依赖锁、前端构建 manifest/hash、DDL/迁移版本；在隔离新环境先完成回归。停写并等待 worker 当前事务，备份专用 MariaDB、storage、PGP_STORAGE_KEY 与配置；备份须加密限权并做恢复演练。部署新代码及其匹配前端制品，只有审核过的显式版本迁移可更新已有新系统库；当前只有 fresh-init，升级有 schema 变化时不得直接覆盖运行。切换反向代理前验证登录、对象权限、WS、下载及持久化。失败回切上一完整代码/制品并恢复与之匹配的数据库和 storage 快照；禁止跨版本混用 schema 或对运行中的库执行清库。
 
 ## 许可证与对应源码
 
-原许可证与版权保留在 `frontend/LICENSE` 等路径。公开网络部署应显著提供与实际版本一致的 Corresponding Source（原前端、修改、安装/构建文件），配置 `CORRESPONDING_SOURCE_URL`；改写为 Python 不改变现有许可证义务。官方安装包/ASAR、含上游签名私钥归档仅隔离取证，不提交、不公开；本项目凭据不提交。
+许可证与版权声明保留在 `frontend/LICENSE` 等路径。公开网络部署应显著提供与实际版本一致的 Corresponding Source（源码、修改、安装/构建文件），配置 `CORRESPONDING_SOURCE_URL`。第三方安装包/ASAR 归档不提交、不公开；本项目凭据不提交。

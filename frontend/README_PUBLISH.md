@@ -9,7 +9,7 @@ npm ci
 npm run build
 ```
 
-构建直接调用本地 Vite，更新 `public/manifest.json` 与 `public/js/build/`。FastAPI 使用这些制品和 `backend/templates/*.html` 提供页面。构建无需启动数据库、Docker 或旧后端，也不创建或修改后端配置。
+构建直接调用本地 Vite，更新 `public/manifest.json` 与 `public/js/build/`。FastAPI 使用这些制品和 `backend/templates/*.html` 提供页面。构建无需启动数据库或 Docker，也不创建或修改后端配置。
 
 `npm start` 启动仅监听 loopback 的 Vite 资源开发服务器，默认端口为 5173，可通过 `APP_DEV_PORT` 调整。当前 FastAPI 宿主只加载构建制品，不接入 Vite HMR；联调页面需重新执行 `npm run build`，然后访问 FastAPI 地址。
 
@@ -37,6 +37,6 @@ npm run electron
 
 ## 命令兼容与运行范围
 
-`node cmd build` / `node cmd prod`、`node cmd dev` 和 `node cmd electron` 是上述命令的兼容入口；在支持 shebang 的系统也可执行 `./cmd`。旧 Laravel 安装、更新、迁移和数据库维护命令已移除；FastAPI 部署与备份流程见 [deploy/README.md](../deploy/README.md)。历史迁移报告和上游知识库中的旧操作说明不适用于当前分支。
+`node cmd build` / `node cmd prod`、`node cmd dev` 和 `node cmd electron` 是上述命令的兼容入口；在支持 shebang 的系统也可执行 `./cmd`。部署与备份流程见 [deploy/README.md](../deploy/README.md)。
 
-Android/iOS 原生工程、EEUI/Weex SDK 及对应构建和上传命令也已移除。手机浏览器仍使用同一套 Web 页面。需要恢复旧工程时，可从 Git 历史查阅。
+仓库不包含移动端原生工程与 EEUI/Weex SDK；手机浏览器使用同一套 Web 页面。

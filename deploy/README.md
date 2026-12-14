@@ -1,6 +1,6 @@
 # Linux Docker deployment
 
-This runs the independent FastAPI application and shipped frontend with dedicated MariaDB, Redis and persistent application data. It does not use the legacy PHP installation or its accounts. The repository's current isolated-use restriction still applies: port 18080 binds to loopback, and the first administrator must be registered before opening access to others.
+This runs the FastAPI application and the shipped frontend with dedicated MariaDB, Redis and persistent application data, all provisioned by this project. The repository's current isolated-use restriction still applies: port 18080 binds to loopback, and the first administrator must be registered before opening access to others.
 
 ## Fresh installation
 
